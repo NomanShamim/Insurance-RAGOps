@@ -1,0 +1,1352 @@
+[
+  {
+    "mode": "simulated",
+    "replicas": 1,
+    "workload": "baseline",
+    "users": 1,
+    "duration_s": 60,
+    "requests": 28,
+    "failures": 0,
+    "error_rate": 0.0,
+    "throughput_rps": 0.48,
+    "avg_latency_ms": 1114.3,
+    "p50_ms": 1100.0,
+    "p95_ms": 1284.0,
+    "p99_ms": 1284.0,
+    "resources": {
+      "generation": {
+        "cpu_pct_avg": 4.6,
+        "cpu_pct_max": 51.8,
+        "mem_mib_avg": 60.6,
+        "mem_mib_max": 60.8
+      },
+      "embedding": {
+        "cpu_pct_avg": 16.8,
+        "cpu_pct_max": 60.7,
+        "mem_mib_avg": 228.7,
+        "mem_mib_max": 240.3
+      },
+      "retrieval": {
+        "cpu_pct_avg": 15.6,
+        "cpu_pct_max": 83.6,
+        "mem_mib_avg": 104.2,
+        "mem_mib_max": 104.7
+      },
+      "api": {
+        "cpu_pct_avg": 13.1,
+        "cpu_pct_max": 60.6,
+        "mem_mib_avg": 56.1,
+        "mem_mib_max": 64.7
+      },
+      "grafana": {
+        "cpu_pct_avg": 1.9,
+        "cpu_pct_max": 12.5,
+        "mem_mib_avg": 205.4,
+        "mem_mib_max": 206.3
+      },
+      "alloy": {
+        "cpu_pct_avg": 1.2,
+        "cpu_pct_max": 3.5,
+        "mem_mib_avg": 166.2,
+        "mem_mib_max": 166.8
+      },
+      "loadbalancer": {
+        "cpu_pct_avg": 0.2,
+        "cpu_pct_max": 0.7,
+        "mem_mib_avg": 16.2,
+        "mem_mib_max": 17.1
+      },
+      "qdrant2": {
+        "cpu_pct_avg": 4.8,
+        "cpu_pct_max": 12.7,
+        "mem_mib_avg": 64.9,
+        "mem_mib_max": 65.9
+      },
+      "qdrant3": {
+        "cpu_pct_avg": 4.0,
+        "cpu_pct_max": 10.4,
+        "mem_mib_avg": 57.4,
+        "mem_mib_max": 59.4
+      },
+      "loki": {
+        "cpu_pct_avg": 5.9,
+        "cpu_pct_max": 29.5,
+        "mem_mib_avg": 148.9,
+        "mem_mib_max": 150.0
+      },
+      "qdrant1": {
+        "cpu_pct_avg": 4.8,
+        "cpu_pct_max": 14.1,
+        "mem_mib_avg": 87.0,
+        "mem_mib_max": 87.5
+      },
+      "prometheus": {
+        "cpu_pct_avg": 4.0,
+        "cpu_pct_max": 21.4,
+        "mem_mib_avg": 128.6,
+        "mem_mib_max": 129.6
+      }
+    },
+    "finished_at": "2026-12-10T22:16:22"
+  },
+  {
+    "mode": "simulated",
+    "replicas": 1,
+    "workload": "light",
+    "users": 10,
+    "duration_s": 60,
+    "requests": 259,
+    "failures": 0,
+    "error_rate": 0.0,
+    "throughput_rps": 4.35,
+    "avg_latency_ms": 1267.8,
+    "p50_ms": 1100.0,
+    "p95_ms": 2400.0,
+    "p99_ms": 2900.0,
+    "resources": {
+      "generation": {
+        "cpu_pct_avg": 9.5,
+        "cpu_pct_max": 53.1,
+        "mem_mib_avg": 60.7,
+        "mem_mib_max": 61.1
+      },
+      "embedding": {
+        "cpu_pct_avg": 18.2,
+        "cpu_pct_max": 51.1,
+        "mem_mib_avg": 229.4,
+        "mem_mib_max": 241.7
+      },
+      "retrieval": {
+        "cpu_pct_avg": 12.2,
+        "cpu_pct_max": 76.8,
+        "mem_mib_avg": 104.4,
+        "mem_mib_max": 104.9
+      },
+      "api": {
+        "cpu_pct_avg": 10.6,
+        "cpu_pct_max": 56.4,
+        "mem_mib_avg": 55.8,
+        "mem_mib_max": 56.2
+      },
+      "grafana": {
+        "cpu_pct_avg": 1.7,
+        "cpu_pct_max": 5.7,
+        "mem_mib_avg": 206.1,
+        "mem_mib_max": 206.8
+      },
+      "alloy": {
+        "cpu_pct_avg": 21.3,
+        "cpu_pct_max": 109.1,
+        "mem_mib_avg": 167.2,
+        "mem_mib_max": 171.3
+      },
+      "loadbalancer": {
+        "cpu_pct_avg": 3.2,
+        "cpu_pct_max": 9.7,
+        "mem_mib_avg": 16.9,
+        "mem_mib_max": 17.4
+      },
+      "qdrant2": {
+        "cpu_pct_avg": 7.4,
+        "cpu_pct_max": 40.1,
+        "mem_mib_avg": 66.9,
+        "mem_mib_max": 68.0
+      },
+      "qdrant3": {
+        "cpu_pct_avg": 3.6,
+        "cpu_pct_max": 5.9,
+        "mem_mib_avg": 62.2,
+        "mem_mib_max": 63.3
+      },
+      "loki": {
+        "cpu_pct_avg": 8.0,
+        "cpu_pct_max": 45.4,
+        "mem_mib_avg": 149.6,
+        "mem_mib_max": 150.4
+      },
+      "qdrant1": {
+        "cpu_pct_avg": 4.5,
+        "cpu_pct_max": 11.3,
+        "mem_mib_avg": 88.7,
+        "mem_mib_max": 89.2
+      },
+      "prometheus": {
+        "cpu_pct_avg": 10.6,
+        "cpu_pct_max": 95.8,
+        "mem_mib_avg": 130.1,
+        "mem_mib_max": 130.7
+      }
+    },
+    "finished_at": "2026-12-10T22:17:29"
+  },
+  {
+    "mode": "simulated",
+    "replicas": 1,
+    "workload": "moderate",
+    "users": 25,
+    "duration_s": 60,
+    "requests": 470,
+    "failures": 0,
+    "error_rate": 0.0,
+    "throughput_rps": 7.82,
+    "avg_latency_ms": 2147.6,
+    "p50_ms": 2100.0,
+    "p95_ms": 2600.0,
+    "p99_ms": 3300.0,
+    "resources": {
+      "generation": {
+        "cpu_pct_avg": 17.4,
+        "cpu_pct_max": 92.0,
+        "mem_mib_avg": 61.6,
+        "mem_mib_max": 62.0
+      },
+      "embedding": {
+        "cpu_pct_avg": 19.8,
+        "cpu_pct_max": 38.7,
+        "mem_mib_avg": 230.2,
+        "mem_mib_max": 231.5
+      },
+      "retrieval": {
+        "cpu_pct_avg": 11.6,
+        "cpu_pct_max": 22.2,
+        "mem_mib_avg": 105.5,
+        "mem_mib_max": 106.1
+      },
+      "api": {
+        "cpu_pct_avg": 16.9,
+        "cpu_pct_max": 38.0,
+        "mem_mib_avg": 57.3,
+        "mem_mib_max": 58.0
+      },
+      "grafana": {
+        "cpu_pct_avg": 1.4,
+        "cpu_pct_max": 7.7,
+        "mem_mib_avg": 205.9,
+        "mem_mib_max": 206.0
+      },
+      "alloy": {
+        "cpu_pct_avg": 7.1,
+        "cpu_pct_max": 11.2,
+        "mem_mib_avg": 173.0,
+        "mem_mib_max": 174.2
+      },
+      "loadbalancer": {
+        "cpu_pct_avg": 5.2,
+        "cpu_pct_max": 16.5,
+        "mem_mib_avg": 17.7,
+        "mem_mib_max": 18.4
+      },
+      "qdrant2": {
+        "cpu_pct_avg": 4.7,
+        "cpu_pct_max": 9.8,
+        "mem_mib_avg": 70.4,
+        "mem_mib_max": 71.6
+      },
+      "qdrant3": {
+        "cpu_pct_avg": 4.9,
+        "cpu_pct_max": 11.5,
+        "mem_mib_avg": 63.5,
+        "mem_mib_max": 64.4
+      },
+      "loki": {
+        "cpu_pct_avg": 4.7,
+        "cpu_pct_max": 18.6,
+        "mem_mib_avg": 153.0,
+        "mem_mib_max": 156.5
+      },
+      "qdrant1": {
+        "cpu_pct_avg": 5.2,
+        "cpu_pct_max": 12.3,
+        "mem_mib_avg": 89.8,
+        "mem_mib_max": 90.8
+      },
+      "prometheus": {
+        "cpu_pct_avg": 3.9,
+        "cpu_pct_max": 17.6,
+        "mem_mib_avg": 132.8,
+        "mem_mib_max": 134.7
+      }
+    },
+    "finished_at": "2026-12-10T22:18:39"
+  },
+  {
+    "mode": "simulated",
+    "replicas": 1,
+    "workload": "high",
+    "users": 50,
+    "duration_s": 60,
+    "requests": 494,
+    "failures": 0,
+    "error_rate": 0.0,
+    "throughput_rps": 7.8,
+    "avg_latency_ms": 5118.6,
+    "p50_ms": 5300.0,
+    "p95_ms": 5600.0,
+    "p99_ms": 5900.0,
+    "resources": {
+      "generation": {
+        "cpu_pct_avg": 11.3,
+        "cpu_pct_max": 70.3,
+        "mem_mib_avg": 62.5,
+        "mem_mib_max": 63.3
+      },
+      "embedding": {
+        "cpu_pct_avg": 33.3,
+        "cpu_pct_max": 102.9,
+        "mem_mib_avg": 232.4,
+        "mem_mib_max": 244.8
+      },
+      "retrieval": {
+        "cpu_pct_avg": 35.9,
+        "cpu_pct_max": 103.5,
+        "mem_mib_avg": 108.6,
+        "mem_mib_max": 118.2
+      },
+      "api": {
+        "cpu_pct_avg": 42.4,
+        "cpu_pct_max": 107.8,
+        "mem_mib_avg": 63.1,
+        "mem_mib_max": 74.0
+      },
+      "grafana": {
+        "cpu_pct_avg": 1.9,
+        "cpu_pct_max": 14.4,
+        "mem_mib_avg": 208.9,
+        "mem_mib_max": 213.9
+      },
+      "alloy": {
+        "cpu_pct_avg": 10.0,
+        "cpu_pct_max": 27.0,
+        "mem_mib_avg": 173.9,
+        "mem_mib_max": 174.4
+      },
+      "loadbalancer": {
+        "cpu_pct_avg": 10.9,
+        "cpu_pct_max": 45.0,
+        "mem_mib_avg": 19.0,
+        "mem_mib_max": 20.0
+      },
+      "qdrant2": {
+        "cpu_pct_avg": 8.4,
+        "cpu_pct_max": 30.4,
+        "mem_mib_avg": 70.1,
+        "mem_mib_max": 71.3
+      },
+      "qdrant3": {
+        "cpu_pct_avg": 8.4,
+        "cpu_pct_max": 22.4,
+        "mem_mib_avg": 63.7,
+        "mem_mib_max": 64.7
+      },
+      "loki": {
+        "cpu_pct_avg": 11.8,
+        "cpu_pct_max": 61.0,
+        "mem_mib_avg": 161.0,
+        "mem_mib_max": 162.1
+      },
+      "qdrant1": {
+        "cpu_pct_avg": 7.0,
+        "cpu_pct_max": 24.4,
+        "mem_mib_avg": 90.4,
+        "mem_mib_max": 91.1
+      },
+      "prometheus": {
+        "cpu_pct_avg": 8.3,
+        "cpu_pct_max": 67.3,
+        "mem_mib_avg": 135.3,
+        "mem_mib_max": 136.3
+      }
+    },
+    "finished_at": "2026-12-10T22:19:51"
+  },
+  {
+    "mode": "simulated",
+    "replicas": 1,
+    "workload": "peak",
+    "users": 100,
+    "duration_s": 60,
+    "requests": 533,
+    "failures": 0,
+    "error_rate": 0.0,
+    "throughput_rps": 7.62,
+    "avg_latency_ms": 10710.7,
+    "p50_ms": 11000.0,
+    "p95_ms": 12000.0,
+    "p99_ms": 12000.0,
+    "resources": {
+      "generation": {
+        "cpu_pct_avg": 5.9,
+        "cpu_pct_max": 14.3,
+        "mem_mib_avg": 63.8,
+        "mem_mib_max": 64.9
+      },
+      "embedding": {
+        "cpu_pct_avg": 56.0,
+        "cpu_pct_max": 117.5,
+        "mem_mib_avg": 233.5,
+        "mem_mib_max": 244.8
+      },
+      "retrieval": {
+        "cpu_pct_avg": 26.8,
+        "cpu_pct_max": 73.8,
+        "mem_mib_avg": 106.8,
+        "mem_mib_max": 107.8
+      },
+      "api": {
+        "cpu_pct_avg": 31.6,
+        "cpu_pct_max": 65.7,
+        "mem_mib_avg": 64.2,
+        "mem_mib_max": 65.3
+      },
+      "grafana": {
+        "cpu_pct_avg": 6.0,
+        "cpu_pct_max": 20.6,
+        "mem_mib_avg": 215.4,
+        "mem_mib_max": 221.1
+      },
+      "alloy": {
+        "cpu_pct_avg": 18.3,
+        "cpu_pct_max": 95.2,
+        "mem_mib_avg": 175.3,
+        "mem_mib_max": 177.0
+      },
+      "loadbalancer": {
+        "cpu_pct_avg": 13.1,
+        "cpu_pct_max": 45.9,
+        "mem_mib_avg": 20.6,
+        "mem_mib_max": 21.9
+      },
+      "qdrant2": {
+        "cpu_pct_avg": 9.6,
+        "cpu_pct_max": 46.9,
+        "mem_mib_avg": 70.4,
+        "mem_mib_max": 71.3
+      },
+      "qdrant3": {
+        "cpu_pct_avg": 11.0,
+        "cpu_pct_max": 51.0,
+        "mem_mib_avg": 62.9,
+        "mem_mib_max": 64.0
+      },
+      "loki": {
+        "cpu_pct_avg": 9.1,
+        "cpu_pct_max": 39.6,
+        "mem_mib_avg": 166.7,
+        "mem_mib_max": 171.4
+      },
+      "qdrant1": {
+        "cpu_pct_avg": 11.4,
+        "cpu_pct_max": 29.7,
+        "mem_mib_avg": 90.1,
+        "mem_mib_max": 91.5
+      },
+      "prometheus": {
+        "cpu_pct_avg": 4.7,
+        "cpu_pct_max": 12.3,
+        "mem_mib_avg": 135.4,
+        "mem_mib_max": 136.0
+      }
+    },
+    "finished_at": "2026-12-10T22:21:11"
+  },
+  {
+    "mode": "simulated",
+    "replicas": 2,
+    "workload": "baseline",
+    "users": 1,
+    "duration_s": 60,
+    "requests": 26,
+    "failures": 0,
+    "error_rate": 0.0,
+    "throughput_rps": 0.46,
+    "avg_latency_ms": 1234.4,
+    "p50_ms": 1200.0,
+    "p95_ms": 1500.0,
+    "p99_ms": 1600.0,
+    "resources": {
+      "api": {
+        "cpu_pct_avg": 3.5,
+        "cpu_pct_max": 22.2,
+        "mem_mib_avg": 110.6,
+        "mem_mib_max": 119.3
+      },
+      "generation": {
+        "cpu_pct_avg": 5.2,
+        "cpu_pct_max": 47.5,
+        "mem_mib_avg": 132.4,
+        "mem_mib_max": 132.8
+      },
+      "embedding": {
+        "cpu_pct_avg": 2.3,
+        "cpu_pct_max": 7.8,
+        "mem_mib_avg": 568.9,
+        "mem_mib_max": 570.5
+      },
+      "retrieval": {
+        "cpu_pct_avg": 14.3,
+        "cpu_pct_max": 87.2,
+        "mem_mib_avg": 224.2,
+        "mem_mib_max": 236.2
+      },
+      "grafana": {
+        "cpu_pct_avg": 12.9,
+        "cpu_pct_max": 99.3,
+        "mem_mib_avg": 199.9,
+        "mem_mib_max": 201.2
+      },
+      "alloy": {
+        "cpu_pct_avg": 5.9,
+        "cpu_pct_max": 21.7,
+        "mem_mib_avg": 153.8,
+        "mem_mib_max": 155.3
+      },
+      "loadbalancer": {
+        "cpu_pct_avg": 1.2,
+        "cpu_pct_max": 5.2,
+        "mem_mib_avg": 15.6,
+        "mem_mib_max": 17.2
+      },
+      "qdrant2": {
+        "cpu_pct_avg": 4.4,
+        "cpu_pct_max": 15.3,
+        "mem_mib_avg": 73.6,
+        "mem_mib_max": 74.2
+      },
+      "qdrant3": {
+        "cpu_pct_avg": 3.4,
+        "cpu_pct_max": 14.7,
+        "mem_mib_avg": 66.6,
+        "mem_mib_max": 67.2
+      },
+      "loki": {
+        "cpu_pct_avg": 7.6,
+        "cpu_pct_max": 22.4,
+        "mem_mib_avg": 155.8,
+        "mem_mib_max": 157.8
+      },
+      "qdrant1": {
+        "cpu_pct_avg": 5.0,
+        "cpu_pct_max": 19.4,
+        "mem_mib_avg": 80.0,
+        "mem_mib_max": 80.7
+      },
+      "prometheus": {
+        "cpu_pct_avg": 4.2,
+        "cpu_pct_max": 12.0,
+        "mem_mib_avg": 131.6,
+        "mem_mib_max": 132.3
+      }
+    },
+    "finished_at": "2026-12-10T22:25:10"
+  },
+  {
+    "mode": "simulated",
+    "replicas": 2,
+    "workload": "light",
+    "users": 10,
+    "duration_s": 60,
+    "requests": 239,
+    "failures": 0,
+    "error_rate": 0.0,
+    "throughput_rps": 4.22,
+    "avg_latency_ms": 1353.9,
+    "p50_ms": 1100.0,
+    "p95_ms": 3900.0,
+    "p99_ms": 4200.0,
+    "resources": {
+      "api": {
+        "cpu_pct_avg": 53.4,
+        "cpu_pct_max": 111.3,
+        "mem_mib_avg": 112.8,
+        "mem_mib_max": 122.8
+      },
+      "generation": {
+        "cpu_pct_avg": 12.1,
+        "cpu_pct_max": 55.9,
+        "mem_mib_avg": 133.7,
+        "mem_mib_max": 142.2
+      },
+      "embedding": {
+        "cpu_pct_avg": 59.2,
+        "cpu_pct_max": 270.8,
+        "mem_mib_avg": 573.3,
+        "mem_mib_max": 586.9
+      },
+      "retrieval": {
+        "cpu_pct_avg": 40.5,
+        "cpu_pct_max": 202.3,
+        "mem_mib_avg": 224.6,
+        "mem_mib_max": 245.2
+      },
+      "grafana": {
+        "cpu_pct_avg": 4.5,
+        "cpu_pct_max": 21.9,
+        "mem_mib_avg": 198.4,
+        "mem_mib_max": 200.1
+      },
+      "alloy": {
+        "cpu_pct_avg": 8.0,
+        "cpu_pct_max": 19.9,
+        "mem_mib_avg": 152.4,
+        "mem_mib_max": 153.1
+      },
+      "loadbalancer": {
+        "cpu_pct_avg": 7.1,
+        "cpu_pct_max": 20.6,
+        "mem_mib_avg": 16.4,
+        "mem_mib_max": 17.0
+      },
+      "qdrant2": {
+        "cpu_pct_avg": 10.7,
+        "cpu_pct_max": 41.1,
+        "mem_mib_avg": 75.0,
+        "mem_mib_max": 76.6
+      },
+      "qdrant3": {
+        "cpu_pct_avg": 7.5,
+        "cpu_pct_max": 29.4,
+        "mem_mib_avg": 67.8,
+        "mem_mib_max": 69.1
+      },
+      "loki": {
+        "cpu_pct_avg": 6.4,
+        "cpu_pct_max": 18.4,
+        "mem_mib_avg": 148.9,
+        "mem_mib_max": 151.2
+      },
+      "qdrant1": {
+        "cpu_pct_avg": 16.9,
+        "cpu_pct_max": 117.8,
+        "mem_mib_avg": 80.7,
+        "mem_mib_max": 82.9
+      },
+      "prometheus": {
+        "cpu_pct_avg": 11.6,
+        "cpu_pct_max": 33.3,
+        "mem_mib_avg": 130.8,
+        "mem_mib_max": 131.4
+      }
+    },
+    "finished_at": "2026-12-10T22:26:24"
+  },
+  {
+    "mode": "simulated",
+    "replicas": 2,
+    "workload": "moderate",
+    "users": 25,
+    "duration_s": 60,
+    "requests": 612,
+    "failures": 0,
+    "error_rate": 0.0,
+    "throughput_rps": 10.52,
+    "avg_latency_ms": 1353.3,
+    "p50_ms": 1200.0,
+    "p95_ms": 2500.0,
+    "p99_ms": 3600.0,
+    "resources": {
+      "api": {
+        "cpu_pct_avg": 31.4,
+        "cpu_pct_max": 113.9,
+        "mem_mib_avg": 111.9,
+        "mem_mib_max": 122.8
+      },
+      "generation": {
+        "cpu_pct_avg": 37.4,
+        "cpu_pct_max": 128.3,
+        "mem_mib_avg": 135.3,
+        "mem_mib_max": 145.0
+      },
+      "embedding": {
+        "cpu_pct_avg": 41.9,
+        "cpu_pct_max": 88.8,
+        "mem_mib_avg": 563.1,
+        "mem_mib_max": 571.1
+      },
+      "retrieval": {
+        "cpu_pct_avg": 57.3,
+        "cpu_pct_max": 130.5,
+        "mem_mib_avg": 223.6,
+        "mem_mib_max": 233.7
+      },
+      "grafana": {
+        "cpu_pct_avg": 2.8,
+        "cpu_pct_max": 13.4,
+        "mem_mib_avg": 192.8,
+        "mem_mib_max": 196.9
+      },
+      "alloy": {
+        "cpu_pct_avg": 11.8,
+        "cpu_pct_max": 22.8,
+        "mem_mib_avg": 146.8,
+        "mem_mib_max": 150.8
+      },
+      "loadbalancer": {
+        "cpu_pct_avg": 8.6,
+        "cpu_pct_max": 27.0,
+        "mem_mib_avg": 17.0,
+        "mem_mib_max": 17.9
+      },
+      "qdrant2": {
+        "cpu_pct_avg": 6.5,
+        "cpu_pct_max": 13.7,
+        "mem_mib_avg": 73.8,
+        "mem_mib_max": 75.0
+      },
+      "qdrant3": {
+        "cpu_pct_avg": 7.1,
+        "cpu_pct_max": 17.1,
+        "mem_mib_avg": 75.0,
+        "mem_mib_max": 78.6
+      },
+      "loki": {
+        "cpu_pct_avg": 8.9,
+        "cpu_pct_max": 28.6,
+        "mem_mib_avg": 153.7,
+        "mem_mib_max": 157.7
+      },
+      "qdrant1": {
+        "cpu_pct_avg": 8.5,
+        "cpu_pct_max": 18.7,
+        "mem_mib_avg": 81.4,
+        "mem_mib_max": 82.5
+      },
+      "prometheus": {
+        "cpu_pct_avg": 4.1,
+        "cpu_pct_max": 17.8,
+        "mem_mib_avg": 128.5,
+        "mem_mib_max": 130.2
+      }
+    },
+    "finished_at": "2026-12-10T22:27:36"
+  },
+  {
+    "mode": "simulated",
+    "replicas": 2,
+    "workload": "high",
+    "users": 50,
+    "duration_s": 60,
+    "requests": 859,
+    "failures": 0,
+    "error_rate": 0.0,
+    "throughput_rps": 14.01,
+    "avg_latency_ms": 2472.4,
+    "p50_ms": 2200.0,
+    "p95_ms": 4700.0,
+    "p99_ms": 6200.0,
+    "resources": {
+      "api": {
+        "cpu_pct_avg": 59.2,
+        "cpu_pct_max": 136.2,
+        "mem_mib_avg": 114.3,
+        "mem_mib_max": 123.6
+      },
+      "generation": {
+        "cpu_pct_avg": 26.4,
+        "cpu_pct_max": 86.8,
+        "mem_mib_avg": 133.7,
+        "mem_mib_max": 142.4
+      },
+      "embedding": {
+        "cpu_pct_avg": 68.3,
+        "cpu_pct_max": 168.2,
+        "mem_mib_avg": 539.8,
+        "mem_mib_max": 556.2
+      },
+      "retrieval": {
+        "cpu_pct_avg": 46.8,
+        "cpu_pct_max": 125.1,
+        "mem_mib_avg": 220.3,
+        "mem_mib_max": 232.3
+      },
+      "grafana": {
+        "cpu_pct_avg": 2.5,
+        "cpu_pct_max": 17.5,
+        "mem_mib_avg": 184.8,
+        "mem_mib_max": 190.8
+      },
+      "alloy": {
+        "cpu_pct_avg": 15.0,
+        "cpu_pct_max": 23.3,
+        "mem_mib_avg": 139.6,
+        "mem_mib_max": 144.4
+      },
+      "loadbalancer": {
+        "cpu_pct_avg": 12.5,
+        "cpu_pct_max": 28.7,
+        "mem_mib_avg": 18.1,
+        "mem_mib_max": 18.9
+      },
+      "qdrant2": {
+        "cpu_pct_avg": 10.6,
+        "cpu_pct_max": 24.1,
+        "mem_mib_avg": 73.2,
+        "mem_mib_max": 74.3
+      },
+      "qdrant3": {
+        "cpu_pct_avg": 9.4,
+        "cpu_pct_max": 17.1,
+        "mem_mib_avg": 73.8,
+        "mem_mib_max": 74.5
+      },
+      "loki": {
+        "cpu_pct_avg": 10.3,
+        "cpu_pct_max": 31.2,
+        "mem_mib_avg": 172.4,
+        "mem_mib_max": 177.8
+      },
+      "qdrant1": {
+        "cpu_pct_avg": 11.1,
+        "cpu_pct_max": 19.9,
+        "mem_mib_avg": 81.6,
+        "mem_mib_max": 82.5
+      },
+      "prometheus": {
+        "cpu_pct_avg": 4.4,
+        "cpu_pct_max": 12.1,
+        "mem_mib_avg": 124.3,
+        "mem_mib_max": 128.3
+      }
+    },
+    "finished_at": "2026-12-10T22:28:45"
+  },
+  {
+    "mode": "simulated",
+    "replicas": 2,
+    "workload": "peak",
+    "users": 100,
+    "duration_s": 60,
+    "requests": 982,
+    "failures": 0,
+    "error_rate": 0.0,
+    "throughput_rps": 14.61,
+    "avg_latency_ms": 5185.3,
+    "p50_ms": 4900.0,
+    "p95_ms": 8400.0,
+    "p99_ms": 9300.0,
+    "resources": {
+      "api": {
+        "cpu_pct_avg": 60.1,
+        "cpu_pct_max": 131.0,
+        "mem_mib_avg": 115.8,
+        "mem_mib_max": 124.9
+      },
+      "generation": {
+        "cpu_pct_avg": 21.8,
+        "cpu_pct_max": 94.7,
+        "mem_mib_avg": 134.3,
+        "mem_mib_max": 146.5
+      },
+      "embedding": {
+        "cpu_pct_avg": 59.9,
+        "cpu_pct_max": 180.2,
+        "mem_mib_avg": 541.3,
+        "mem_mib_max": 552.3
+      },
+      "retrieval": {
+        "cpu_pct_avg": 51.6,
+        "cpu_pct_max": 139.1,
+        "mem_mib_avg": 223.4,
+        "mem_mib_max": 232.9
+      },
+      "grafana": {
+        "cpu_pct_avg": 1.7,
+        "cpu_pct_max": 12.0,
+        "mem_mib_avg": 185.1,
+        "mem_mib_max": 187.7
+      },
+      "alloy": {
+        "cpu_pct_avg": 13.0,
+        "cpu_pct_max": 24.7,
+        "mem_mib_avg": 144.9,
+        "mem_mib_max": 146.5
+      },
+      "loadbalancer": {
+        "cpu_pct_avg": 10.5,
+        "cpu_pct_max": 24.0,
+        "mem_mib_avg": 21.2,
+        "mem_mib_max": 22.5
+      },
+      "qdrant2": {
+        "cpu_pct_avg": 9.6,
+        "cpu_pct_max": 30.9,
+        "mem_mib_avg": 73.4,
+        "mem_mib_max": 75.1
+      },
+      "qdrant3": {
+        "cpu_pct_avg": 8.7,
+        "cpu_pct_max": 20.9,
+        "mem_mib_avg": 74.3,
+        "mem_mib_max": 75.6
+      },
+      "loki": {
+        "cpu_pct_avg": 4.2,
+        "cpu_pct_max": 7.9,
+        "mem_mib_avg": 180.7,
+        "mem_mib_max": 184.8
+      },
+      "qdrant1": {
+        "cpu_pct_avg": 9.0,
+        "cpu_pct_max": 20.4,
+        "mem_mib_avg": 81.9,
+        "mem_mib_max": 83.5
+      },
+      "prometheus": {
+        "cpu_pct_avg": 2.9,
+        "cpu_pct_max": 9.7,
+        "mem_mib_avg": 124.5,
+        "mem_mib_max": 126.8
+      }
+    },
+    "finished_at": "2026-12-10T22:30:00"
+  },
+  {
+    "mode": "simulated",
+    "replicas": 4,
+    "workload": "baseline",
+    "users": 1,
+    "duration_s": 60,
+    "requests": 26,
+    "failures": 0,
+    "error_rate": 0.0,
+    "throughput_rps": 0.45,
+    "avg_latency_ms": 1296.6,
+    "p50_ms": 1200.0,
+    "p95_ms": 2300.0,
+    "p99_ms": 2588.0,
+    "resources": {
+      "api": {
+        "cpu_pct_avg": 26.1,
+        "cpu_pct_max": 110.3,
+        "mem_mib_avg": 195.8,
+        "mem_mib_max": 212.2
+      },
+      "generation": {
+        "cpu_pct_avg": 42.6,
+        "cpu_pct_max": 164.4,
+        "mem_mib_avg": 208.0,
+        "mem_mib_max": 218.1
+      },
+      "retrieval": {
+        "cpu_pct_avg": 33.6,
+        "cpu_pct_max": 117.0,
+        "mem_mib_avg": 336.8,
+        "mem_mib_max": 344.6
+      },
+      "embedding": {
+        "cpu_pct_avg": 13.6,
+        "cpu_pct_max": 69.0,
+        "mem_mib_avg": 772.9,
+        "mem_mib_max": 783.0
+      },
+      "grafana": {
+        "cpu_pct_avg": 9.7,
+        "cpu_pct_max": 76.0,
+        "mem_mib_avg": 175.0,
+        "mem_mib_max": 181.7
+      },
+      "alloy": {
+        "cpu_pct_avg": 5.0,
+        "cpu_pct_max": 14.7,
+        "mem_mib_avg": 171.8,
+        "mem_mib_max": 175.9
+      },
+      "loadbalancer": {
+        "cpu_pct_avg": 2.1,
+        "cpu_pct_max": 9.5,
+        "mem_mib_avg": 10.6,
+        "mem_mib_max": 11.2
+      },
+      "qdrant2": {
+        "cpu_pct_avg": 3.9,
+        "cpu_pct_max": 15.7,
+        "mem_mib_avg": 55.4,
+        "mem_mib_max": 57.1
+      },
+      "qdrant3": {
+        "cpu_pct_avg": 5.4,
+        "cpu_pct_max": 16.6,
+        "mem_mib_avg": 59.9,
+        "mem_mib_max": 61.5
+      },
+      "loki": {
+        "cpu_pct_avg": 7.2,
+        "cpu_pct_max": 28.3,
+        "mem_mib_avg": 183.7,
+        "mem_mib_max": 184.7
+      },
+      "qdrant1": {
+        "cpu_pct_avg": 4.8,
+        "cpu_pct_max": 15.8,
+        "mem_mib_avg": 71.9,
+        "mem_mib_max": 73.0
+      },
+      "prometheus": {
+        "cpu_pct_avg": 4.6,
+        "cpu_pct_max": 9.8,
+        "mem_mib_avg": 131.1,
+        "mem_mib_max": 133.5
+      }
+    },
+    "finished_at": "2026-12-10T22:33:39"
+  },
+  {
+    "mode": "simulated",
+    "replicas": 4,
+    "workload": "light",
+    "users": 10,
+    "duration_s": 60,
+    "requests": 255,
+    "failures": 0,
+    "error_rate": 0.0,
+    "throughput_rps": 4.31,
+    "avg_latency_ms": 1350.7,
+    "p50_ms": 1100.0,
+    "p95_ms": 3500.0,
+    "p99_ms": 4200.0,
+    "resources": {
+      "api": {
+        "cpu_pct_avg": 43.9,
+        "cpu_pct_max": 129.7,
+        "mem_mib_avg": 194.7,
+        "mem_mib_max": 204.4
+      },
+      "generation": {
+        "cpu_pct_avg": 56.5,
+        "cpu_pct_max": 320.6,
+        "mem_mib_avg": 211.6,
+        "mem_mib_max": 229.6
+      },
+      "retrieval": {
+        "cpu_pct_avg": 37.5,
+        "cpu_pct_max": 117.4,
+        "mem_mib_avg": 333.5,
+        "mem_mib_max": 341.0
+      },
+      "embedding": {
+        "cpu_pct_avg": 71.2,
+        "cpu_pct_max": 264.5,
+        "mem_mib_avg": 768.0,
+        "mem_mib_max": 788.6
+      },
+      "grafana": {
+        "cpu_pct_avg": 9.0,
+        "cpu_pct_max": 58.7,
+        "mem_mib_avg": 180.0,
+        "mem_mib_max": 183.9
+      },
+      "alloy": {
+        "cpu_pct_avg": 8.7,
+        "cpu_pct_max": 19.8,
+        "mem_mib_avg": 171.5,
+        "mem_mib_max": 173.7
+      },
+      "loadbalancer": {
+        "cpu_pct_avg": 6.9,
+        "cpu_pct_max": 22.8,
+        "mem_mib_avg": 11.2,
+        "mem_mib_max": 12.1
+      },
+      "qdrant2": {
+        "cpu_pct_avg": 4.8,
+        "cpu_pct_max": 10.6,
+        "mem_mib_avg": 56.3,
+        "mem_mib_max": 57.3
+      },
+      "qdrant3": {
+        "cpu_pct_avg": 5.7,
+        "cpu_pct_max": 11.2,
+        "mem_mib_avg": 61.1,
+        "mem_mib_max": 62.4
+      },
+      "loki": {
+        "cpu_pct_avg": 6.9,
+        "cpu_pct_max": 20.2,
+        "mem_mib_avg": 187.4,
+        "mem_mib_max": 189.0
+      },
+      "qdrant1": {
+        "cpu_pct_avg": 6.5,
+        "cpu_pct_max": 18.0,
+        "mem_mib_avg": 73.0,
+        "mem_mib_max": 74.5
+      },
+      "prometheus": {
+        "cpu_pct_avg": 4.8,
+        "cpu_pct_max": 11.7,
+        "mem_mib_avg": 130.7,
+        "mem_mib_max": 132.7
+      }
+    },
+    "finished_at": "2026-12-10T22:34:49"
+  },
+  {
+    "mode": "simulated",
+    "replicas": 4,
+    "workload": "moderate",
+    "users": 25,
+    "duration_s": 60,
+    "requests": 493,
+    "failures": 0,
+    "error_rate": 0.0,
+    "throughput_rps": 8.05,
+    "avg_latency_ms": 2075.0,
+    "p50_ms": 1400.0,
+    "p95_ms": 6100.0,
+    "p99_ms": 8300.0,
+    "resources": {
+      "api": {
+        "cpu_pct_avg": 78.1,
+        "cpu_pct_max": 144.5,
+        "mem_mib_avg": 194.5,
+        "mem_mib_max": 204.1
+      },
+      "generation": {
+        "cpu_pct_avg": 49.3,
+        "cpu_pct_max": 209.0,
+        "mem_mib_avg": 225.1,
+        "mem_mib_max": 258.0
+      },
+      "retrieval": {
+        "cpu_pct_avg": 88.6,
+        "cpu_pct_max": 185.9,
+        "mem_mib_avg": 333.0,
+        "mem_mib_max": 347.1
+      },
+      "embedding": {
+        "cpu_pct_avg": 94.0,
+        "cpu_pct_max": 224.4,
+        "mem_mib_avg": 781.6,
+        "mem_mib_max": 804.1
+      },
+      "grafana": {
+        "cpu_pct_avg": 5.7,
+        "cpu_pct_max": 24.1,
+        "mem_mib_avg": 189.0,
+        "mem_mib_max": 194.6
+      },
+      "alloy": {
+        "cpu_pct_avg": 15.2,
+        "cpu_pct_max": 35.7,
+        "mem_mib_avg": 170.7,
+        "mem_mib_max": 181.2
+      },
+      "loadbalancer": {
+        "cpu_pct_avg": 15.0,
+        "cpu_pct_max": 41.2,
+        "mem_mib_avg": 12.3,
+        "mem_mib_max": 13.2
+      },
+      "qdrant2": {
+        "cpu_pct_avg": 10.8,
+        "cpu_pct_max": 21.0,
+        "mem_mib_avg": 56.2,
+        "mem_mib_max": 57.0
+      },
+      "qdrant3": {
+        "cpu_pct_avg": 10.8,
+        "cpu_pct_max": 21.9,
+        "mem_mib_avg": 59.8,
+        "mem_mib_max": 62.5
+      },
+      "loki": {
+        "cpu_pct_avg": 8.1,
+        "cpu_pct_max": 14.4,
+        "mem_mib_avg": 182.3,
+        "mem_mib_max": 189.3
+      },
+      "qdrant1": {
+        "cpu_pct_avg": 11.6,
+        "cpu_pct_max": 19.8,
+        "mem_mib_avg": 73.7,
+        "mem_mib_max": 75.4
+      },
+      "prometheus": {
+        "cpu_pct_avg": 7.0,
+        "cpu_pct_max": 24.9,
+        "mem_mib_avg": 125.0,
+        "mem_mib_max": 130.2
+      }
+    },
+    "finished_at": "2026-12-10T22:36:02"
+  },
+  {
+    "mode": "simulated",
+    "replicas": 4,
+    "workload": "high",
+    "users": 50,
+    "duration_s": 60,
+    "requests": 664,
+    "failures": 0,
+    "error_rate": 0.0,
+    "throughput_rps": 8.8,
+    "avg_latency_ms": 3729.9,
+    "p50_ms": 2100.0,
+    "p95_ms": 14000.0,
+    "p99_ms": 26000.0,
+    "resources": {
+      "api": {
+        "cpu_pct_avg": 102.3,
+        "cpu_pct_max": 200.4,
+        "mem_mib_avg": 194.9,
+        "mem_mib_max": 212.0
+      },
+      "generation": {
+        "cpu_pct_avg": 45.0,
+        "cpu_pct_max": 135.5,
+        "mem_mib_avg": 222.3,
+        "mem_mib_max": 234.6
+      },
+      "retrieval": {
+        "cpu_pct_avg": 86.3,
+        "cpu_pct_max": 144.7,
+        "mem_mib_avg": 339.1,
+        "mem_mib_max": 351.9
+      },
+      "embedding": {
+        "cpu_pct_avg": 129.1,
+        "cpu_pct_max": 215.2,
+        "mem_mib_avg": 783.1,
+        "mem_mib_max": 796.2
+      },
+      "grafana": {
+        "cpu_pct_avg": 12.8,
+        "cpu_pct_max": 47.1,
+        "mem_mib_avg": 173.2,
+        "mem_mib_max": 183.6
+      },
+      "alloy": {
+        "cpu_pct_avg": 18.9,
+        "cpu_pct_max": 42.5,
+        "mem_mib_avg": 144.4,
+        "mem_mib_max": 164.8
+      },
+      "loadbalancer": {
+        "cpu_pct_avg": 13.7,
+        "cpu_pct_max": 26.0,
+        "mem_mib_avg": 12.7,
+        "mem_mib_max": 14.6
+      },
+      "qdrant2": {
+        "cpu_pct_avg": 12.7,
+        "cpu_pct_max": 27.8,
+        "mem_mib_avg": 52.3,
+        "mem_mib_max": 55.8
+      },
+      "qdrant3": {
+        "cpu_pct_avg": 15.2,
+        "cpu_pct_max": 34.2,
+        "mem_mib_avg": 55.6,
+        "mem_mib_max": 58.5
+      },
+      "loki": {
+        "cpu_pct_avg": 20.8,
+        "cpu_pct_max": 88.2,
+        "mem_mib_avg": 172.4,
+        "mem_mib_max": 177.6
+      },
+      "qdrant1": {
+        "cpu_pct_avg": 14.5,
+        "cpu_pct_max": 28.6,
+        "mem_mib_avg": 68.2,
+        "mem_mib_max": 72.8
+      },
+      "prometheus": {
+        "cpu_pct_avg": 12.7,
+        "cpu_pct_max": 34.3,
+        "mem_mib_avg": 118.8,
+        "mem_mib_max": 120.8
+      }
+    },
+    "finished_at": "2026-12-10T22:37:28"
+  },
+  {
+    "mode": "simulated",
+    "replicas": 4,
+    "workload": "peak",
+    "users": 100,
+    "duration_s": 60,
+    "requests": 926,
+    "failures": 0,
+    "error_rate": 0.0,
+    "throughput_rps": 14.97,
+    "avg_latency_ms": 5325.7,
+    "p50_ms": 4500.0,
+    "p95_ms": 12000.0,
+    "p99_ms": 14000.0,
+    "resources": {
+      "api": {
+        "cpu_pct_avg": 82.9,
+        "cpu_pct_max": 141.1,
+        "mem_mib_avg": 197.0,
+        "mem_mib_max": 229.3
+      },
+      "generation": {
+        "cpu_pct_avg": 56.8,
+        "cpu_pct_max": 125.8,
+        "mem_mib_avg": 222.4,
+        "mem_mib_max": 242.7
+      },
+      "retrieval": {
+        "cpu_pct_avg": 79.1,
+        "cpu_pct_max": 124.9,
+        "mem_mib_avg": 322.4,
+        "mem_mib_max": 343.8
+      },
+      "embedding": {
+        "cpu_pct_avg": 117.4,
+        "cpu_pct_max": 230.4,
+        "mem_mib_avg": 744.5,
+        "mem_mib_max": 786.6
+      },
+      "grafana": {
+        "cpu_pct_avg": 31.8,
+        "cpu_pct_max": 146.3,
+        "mem_mib_avg": 165.3,
+        "mem_mib_max": 175.5
+      },
+      "alloy": {
+        "cpu_pct_avg": 39.5,
+        "cpu_pct_max": 117.9,
+        "mem_mib_avg": 136.5,
+        "mem_mib_max": 151.3
+      },
+      "loadbalancer": {
+        "cpu_pct_avg": 18.1,
+        "cpu_pct_max": 33.5,
+        "mem_mib_avg": 13.7,
+        "mem_mib_max": 15.9
+      },
+      "qdrant2": {
+        "cpu_pct_avg": 15.2,
+        "cpu_pct_max": 30.7,
+        "mem_mib_avg": 68.0,
+        "mem_mib_max": 78.6
+      },
+      "qdrant3": {
+        "cpu_pct_avg": 22.4,
+        "cpu_pct_max": 111.7,
+        "mem_mib_avg": 62.9,
+        "mem_mib_max": 79.0
+      },
+      "loki": {
+        "cpu_pct_avg": 13.8,
+        "cpu_pct_max": 35.7,
+        "mem_mib_avg": 178.7,
+        "mem_mib_max": 199.4
+      },
+      "qdrant1": {
+        "cpu_pct_avg": 28.0,
+        "cpu_pct_max": 135.3,
+        "mem_mib_avg": 83.0,
+        "mem_mib_max": 103.0
+      },
+      "prometheus": {
+        "cpu_pct_avg": 11.1,
+        "cpu_pct_max": 52.3,
+        "mem_mib_avg": 114.0,
+        "mem_mib_max": 119.9
+      }
+    },
+    "finished_at": "2026-12-10T22:38:41"
+  }
+]

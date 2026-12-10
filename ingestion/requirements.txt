@@ -1,0 +1,6 @@
+-r ../common/requirements.txt
+qdrant-client==1.20.0
+PyMuPDF==1.26.7
+tokenizers==0.23.3
+huggingface-hub==1.33.0
+python-multipart==0.0.34

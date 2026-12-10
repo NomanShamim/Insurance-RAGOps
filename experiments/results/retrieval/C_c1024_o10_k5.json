@@ -1,0 +1,1016 @@
+{
+  "top_k": 5,
+  "collection": "exp_c1024_o10",
+  "overall": {
+    "context_precision": 0.714,
+    "context_recall": 0.832,
+    "n_answerable": 43
+  },
+  "latency_ms": {
+    "client": {
+      "avg": 294.4,
+      "p50": 173.0,
+      "p95": 1571.1,
+      "max": 2291.6
+    },
+    "query_embedding": {
+      "avg": 91.6,
+      "p50": 64.4,
+      "p95": 145.5,
+      "max": 943.4
+    },
+    "qdrant": {
+      "avg": 94.0,
+      "p50": 29.2,
+      "p95": 221.0,
+      "max": 2078.4
+    }
+  },
+  "by_category": {
+    "complex_conditional": {
+      "n": 11,
+      "top_score_min": 0.841,
+      "top_score_mean": 0.869,
+      "top_score_max": 0.909,
+      "context_precision": 0.673,
+      "context_recall": 0.841
+    },
+    "cross_document": {
+      "n": 10,
+      "top_score_min": 0.816,
+      "top_score_mean": 0.852,
+      "top_score_max": 0.9,
+      "context_precision": 0.752,
+      "context_recall": 0.62
+    },
+    "exclusions_limitations": {
+      "n": 6,
+      "top_score_min": 0.841,
+      "top_score_mean": 0.861,
+      "top_score_max": 0.892,
+      "context_precision": 0.768,
+      "context_recall": 0.933
+    },
+    "irrelevant": {
+      "n": 6,
+      "top_score_min": 0.672,
+      "top_score_mean": 0.713,
+      "top_score_max": 0.778,
+      "context_precision": null,
+      "context_recall": null
+    },
+    "simple_factual": {
+      "n": 16,
+      "top_score_min": 0.823,
+      "top_score_mean": 0.857,
+      "top_score_max": 0.883,
+      "context_precision": 0.697,
+      "context_recall": 0.922
+    },
+    "unanswerable": {
+      "n": 6,
+      "top_score_min": 0.797,
+      "top_score_mean": 0.836,
+      "top_score_max": 0.891,
+      "context_precision": null,
+      "context_recall": null
+    }
+  },
+  "rows": [
+    {
+      "id": "SF01",
+      "category": "simple_factual",
+      "top_score": 0.8629,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "client_ms": 495.2,
+      "embedding_ms": 96.5,
+      "qdrant_ms": 129.2,
+      "retrieved": [
+        "Motor-Insura#p1-1",
+        "Motor-Insura#p1-2",
+        "Motor-Insura#p2-3",
+        "Motor-Insura#p2-3",
+        "Home-Insuran#p9-10"
+      ]
+    },
+    {
+      "id": "SF02",
+      "category": "simple_factual",
+      "top_score": 0.8665,
+      "context_precision": 0.7555555555555555,
+      "context_recall": 0.75,
+      "client_ms": 127.8,
+      "embedding_ms": 55.8,
+      "qdrant_ms": 36.9,
+      "retrieved": [
+        "Policy-Wordi#p6-7",
+        "Policy-Wordi#p21-23",
+        "Policy-Wordi#p12-13",
+        "Policy-Wordi#p4-6",
+        "Policy-Wordi#p1-2"
+      ]
+    },
+    {
+      "id": "SF03",
+      "category": "simple_factual",
+      "top_score": 0.8456,
+      "context_precision": 0.5,
+      "context_recall": 1.0,
+      "client_ms": 195.2,
+      "embedding_ms": 60.3,
+      "qdrant_ms": 95.5,
+      "retrieved": [
+        "Home-Insuran#p12-14",
+        "Motor-Insura#p1-1",
+        "Home-Insuran#p4-7",
+        "Motor-Insura#p1-2",
+        "Home-Insuran#p7-8"
+      ]
+    },
+    {
+      "id": "SF04",
+      "category": "simple_factual",
+      "top_score": 0.8752,
+      "context_precision": 0.2,
+      "context_recall": 1.0,
+      "client_ms": 316.2,
+      "embedding_ms": 145.5,
+      "qdrant_ms": 94.8,
+      "retrieved": [
+        "Domestic-Air#p5-8",
+        "Domestic-Air#p10-11",
+        "Policy-Wordi#p4-6",
+        "Policy-Wordi#p2-4",
+        "Domestic-Air#p1-4"
+      ]
+    },
+    {
+      "id": "SF05",
+      "category": "simple_factual",
+      "top_score": 0.8608,
+      "context_precision": 0.75,
+      "context_recall": 0.5,
+      "client_ms": 188.4,
+      "embedding_ms": 80.6,
+      "qdrant_ms": 30.0,
+      "retrieved": [
+        "Domestic-Air#p10-11",
+        "Domestic-Air#p5-8",
+        "Domestic-Air#p19-19",
+        "Domestic-Air#p8-10",
+        "Domestic-Air#p11-14"
+      ]
+    },
+    {
+      "id": "SF06",
+      "category": "simple_factual",
+      "top_score": 0.8644,
+      "context_precision": 0.5,
+      "context_recall": 0.5,
+      "client_ms": 1741.9,
+      "embedding_ms": 58.9,
+      "qdrant_ms": 356.1,
+      "retrieved": [
+        "Policy-Wordi#p4-6",
+        "Policy-Wordi#p18-20",
+        "Policy-Wordi#p6-7",
+        "Policy-Wordi#p17-18",
+        "Policy-Wordi#p12-13"
+      ]
+    },
+    {
+      "id": "SF07",
+      "category": "simple_factual",
+      "top_score": 0.8829,
+      "context_precision": 0.5833333333333333,
+      "context_recall": 1.0,
+      "client_ms": 402.7,
+      "embedding_ms": 61.8,
+      "qdrant_ms": 93.9,
+      "retrieved": [
+        "Policy-Wordi#p4-6",
+        "Policy-Wordi#p2-4",
+        "Policy-Wordi#p1-2",
+        "Policy-Wordi#p6-7",
+        "Policy-Wordi#p18-20"
+      ]
+    },
+    {
+      "id": "SF08",
+      "category": "simple_factual",
+      "top_score": 0.8293,
+      "context_precision": 0.2,
+      "context_recall": 1.0,
+      "client_ms": 1571.1,
+      "embedding_ms": 943.4,
+      "qdrant_ms": 189.0,
+      "retrieved": [
+        "Policy-Wordi#p21-23",
+        "Policy-Wordi#p4-6",
+        "Domestic-Air#p5-8",
+        "Domestic-Air#p4-6",
+        "Domestic-Air#p8-10"
+      ]
+    },
+    {
+      "id": "SF09",
+      "category": "simple_factual",
+      "top_score": 0.8581,
+      "context_precision": 0.8333333333333333,
+      "context_recall": 1.0,
+      "client_ms": 587.7,
+      "embedding_ms": 127.6,
+      "qdrant_ms": 177.4,
+      "retrieved": [
+        "Policy-Wordi#p4-6",
+        "Policy-Wordi#p2-4",
+        "Policy-Wordi#p6-7",
+        "Domestic-Air#p8-10",
+        "Policy-Wordi#p21-23"
+      ]
+    },
+    {
+      "id": "SF10",
+      "category": "simple_factual",
+      "top_score": 0.8603,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "client_ms": 218.1,
+      "embedding_ms": 56.9,
+      "qdrant_ms": 16.3,
+      "retrieved": [
+        "Policy-Wordi#p4-6",
+        "Policy-Wordi#p2-4",
+        "Policy-Wordi#p6-7",
+        "Policy-Wordi#p21-23",
+        "Policy-Wordi#p17-18"
+      ]
+    },
+    {
+      "id": "SF11",
+      "category": "simple_factual",
+      "top_score": 0.8806,
+      "context_precision": 0.8333333333333333,
+      "context_recall": 1.0,
+      "client_ms": 229.2,
+      "embedding_ms": 117.4,
+      "qdrant_ms": 67.1,
+      "retrieved": [
+        "Policy-Wordi#p4-6",
+        "Policy-Wordi#p21-23",
+        "Policy-Wordi#p2-4",
+        "Policy-Wordi#p6-7",
+        "Domestic-Air#p8-10"
+      ]
+    },
+    {
+      "id": "SF12",
+      "category": "simple_factual",
+      "top_score": 0.827,
+      "context_precision": 0.5,
+      "context_recall": 1.0,
+      "client_ms": 308.8,
+      "embedding_ms": 94.4,
+      "qdrant_ms": 87.5,
+      "retrieved": [
+        "Motor-Insura#p2-3",
+        "Motor-Insura#p1-1",
+        "Motor-Insura#p2-3",
+        "Motor-Insura#p1-2",
+        "Personal-Acc#p1-2"
+      ]
+    },
+    {
+      "id": "SF13",
+      "category": "simple_factual",
+      "top_score": 0.8431,
+      "context_precision": 0.5,
+      "context_recall": 1.0,
+      "client_ms": 2291.6,
+      "embedding_ms": 93.9,
+      "qdrant_ms": 2078.4,
+      "retrieved": [
+        "Domestic-Air#p4-6",
+        "Motor-Insura#p1-2",
+        "Motor-Insura#p2-3",
+        "Motor-Insura#p1-1",
+        "Motor-Insura#p2-3"
+      ]
+    },
+    {
+      "id": "SF14",
+      "category": "simple_factual",
+      "top_score": 0.8721,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "client_ms": 429.0,
+      "embedding_ms": 246.1,
+      "qdrant_ms": 127.0,
+      "retrieved": [
+        "Home-Insuran#p12-14",
+        "Home-Insuran#p11-13",
+        "Home-Insuran#p8-9",
+        "Home-Insuran#p9-10",
+        "Home-Insuran#p7-8"
+      ]
+    },
+    {
+      "id": "SF15",
+      "category": "simple_factual",
+      "top_score": 0.8579,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "client_ms": 180.1,
+      "embedding_ms": 124.0,
+      "qdrant_ms": 11.7,
+      "retrieved": [
+        "Home-Insuran#p12-14",
+        "Home-Insuran#p8-9",
+        "Home-Insuran#p1-4",
+        "Home-Insuran#p9-10",
+        "Home-Insuran#p11-13"
+      ]
+    },
+    {
+      "id": "SF16",
+      "category": "simple_factual",
+      "top_score": 0.8234,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "client_ms": 89.6,
+      "embedding_ms": 41.3,
+      "qdrant_ms": 17.3,
+      "retrieved": [
+        "Policy-Wordi#p2-4",
+        "Policy-Wordi#p4-6",
+        "Policy-Wordi#p6-7",
+        "Policy-Wordi#p21-23",
+        "Policy-Wordi#p18-20"
+      ]
+    },
+    {
+      "id": "CC01",
+      "category": "complex_conditional",
+      "top_score": 0.8549,
+      "context_precision": 0.95,
+      "context_recall": 1.0,
+      "client_ms": 132.3,
+      "embedding_ms": 39.4,
+      "qdrant_ms": 45.5,
+      "retrieved": [
+        "Motor-Insura#p2-3",
+        "Motor-Insura#p1-2",
+        "Motor-Insura#p1-1",
+        "Domestic-Air#p11-14",
+        "Motor-Insura#p2-3"
+      ]
+    },
+    {
+      "id": "CC02",
+      "category": "complex_conditional",
+      "top_score": 0.8531,
+      "context_precision": 0.0,
+      "context_recall": 0.0,
+      "client_ms": 188.7,
+      "embedding_ms": 72.1,
+      "qdrant_ms": 25.4,
+      "retrieved": [
+        "Home-Insuran#p7-8",
+        "Home-Insuran#p1-4",
+        "Home-Insuran#p9-10",
+        "Home-Insuran#p8-9",
+        "Home-Insuran#p10-11"
+      ]
+    },
+    {
+      "id": "CC03",
+      "category": "complex_conditional",
+      "top_score": 0.8838,
+      "context_precision": 0.75,
+      "context_recall": 1.0,
+      "client_ms": 173.0,
+      "embedding_ms": 67.9,
+      "qdrant_ms": 31.0,
+      "retrieved": [
+        "Motor-Insura#p1-1",
+        "Motor-Insura#p2-3",
+        "Motor-Insura#p2-3",
+        "Motor-Insura#p1-2",
+        "Personal-Acc#p1-2"
+      ]
+    },
+    {
+      "id": "CC04",
+      "category": "complex_conditional",
+      "top_score": 0.848,
+      "context_precision": 0.5,
+      "context_recall": 1.0,
+      "client_ms": 170.7,
+      "embedding_ms": 55.7,
+      "qdrant_ms": 41.4,
+      "retrieved": [
+        "Motor-Insura#p2-3",
+        "Motor-Insura#p1-1",
+        "Motor-Insura#p2-3",
+        "Motor-Insura#p1-2",
+        "Home-Insuran#p10-11"
+      ]
+    },
+    {
+      "id": "CC05",
+      "category": "complex_conditional",
+      "top_score": 0.8529,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "client_ms": 255.9,
+      "embedding_ms": 140.9,
+      "qdrant_ms": 38.8,
+      "retrieved": [
+        "Motor-Insura#p2-3",
+        "Motor-Insura#p2-3",
+        "Motor-Insura#p1-1",
+        "Motor-Insura#p1-2",
+        "Home-Insuran#p11-13"
+      ]
+    },
+    {
+      "id": "CC06",
+      "category": "complex_conditional",
+      "top_score": 0.8735,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "client_ms": 193.3,
+      "embedding_ms": 64.4,
+      "qdrant_ms": 17.3,
+      "retrieved": [
+        "Motor-Insura#p1-1",
+        "Motor-Insura#p1-2",
+        "Motor-Insura#p2-3",
+        "Motor-Insura#p2-3",
+        "Home-Insuran#p8-9"
+      ]
+    },
+    {
+      "id": "CC07",
+      "category": "complex_conditional",
+      "top_score": 0.8408,
+      "context_precision": 0.5,
+      "context_recall": 0.5,
+      "client_ms": 105.5,
+      "embedding_ms": 50.3,
+      "qdrant_ms": 23.5,
+      "retrieved": [
+        "Domestic-Air#p10-11",
+        "Domestic-Air#p5-8",
+        "Policy-Wordi#p2-4",
+        "Policy-Wordi#p4-6",
+        "Domestic-Air#p8-10"
+      ]
+    },
+    {
+      "id": "CC08",
+      "category": "complex_conditional",
+      "top_score": 0.909,
+      "context_precision": 0.5,
+      "context_recall": 1.0,
+      "client_ms": 174.2,
+      "embedding_ms": 101.9,
+      "qdrant_ms": 15.3,
+      "retrieved": [
+        "Policy-Wordi#p6-7",
+        "Policy-Wordi#p4-6",
+        "Policy-Wordi#p21-23",
+        "Policy-Wordi#p1-2",
+        "Policy-Wordi#p2-4"
+      ]
+    },
+    {
+      "id": "CC09",
+      "category": "complex_conditional",
+      "top_score": 0.9004,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "client_ms": 127.1,
+      "embedding_ms": 62.4,
+      "qdrant_ms": 18.4,
+      "retrieved": [
+        "Personal-Acc#p1-2",
+        "Personal-Acc#p1-2",
+        "Policy-Wordi#p13-17",
+        "Policy-Wordi#p10-12",
+        "Policy-Wordi#p12-13"
+      ]
+    },
+    {
+      "id": "CC10",
+      "category": "complex_conditional",
+      "top_score": 0.8554,
+      "context_precision": 0.2,
+      "context_recall": 1.0,
+      "client_ms": 128.4,
+      "embedding_ms": 58.7,
+      "qdrant_ms": 22.3,
+      "retrieved": [
+        "Policy-Wordi#p12-13",
+        "Policy-Wordi#p6-7",
+        "Policy-Wordi#p18-20",
+        "Domestic-Air#p4-6",
+        "Personal-Acc#p1-2"
+      ]
+    },
+    {
+      "id": "CC11",
+      "category": "complex_conditional",
+      "top_score": 0.8903,
+      "context_precision": 1.0,
+      "context_recall": 0.75,
+      "client_ms": 218.0,
+      "embedding_ms": 99.9,
+      "qdrant_ms": 55.3,
+      "retrieved": [
+        "Policy-Wordi#p2-4",
+        "Policy-Wordi#p1-2",
+        "Policy-Wordi#p20-22",
+        "Policy-Wordi#p6-7",
+        "Domestic-Air#p5-8"
+      ]
+    },
+    {
+      "id": "CD01",
+      "category": "cross_document",
+      "top_score": 0.8528,
+      "context_precision": 1.0,
+      "context_recall": 0.8461538461538461,
+      "client_ms": 145.8,
+      "embedding_ms": 67.1,
+      "qdrant_ms": 21.7,
+      "retrieved": [
+        "Domestic-Air#p1-4",
+        "Domestic-Air#p5-8",
+        "Policy-Wordi#p1-2",
+        "Policy-Wordi#p4-6",
+        "Policy-Wordi#p21-23"
+      ]
+    },
+    {
+      "id": "CD02",
+      "category": "cross_document",
+      "top_score": 0.8497,
+      "context_precision": 1.0,
+      "context_recall": 0.2,
+      "client_ms": 115.7,
+      "embedding_ms": 40.8,
+      "qdrant_ms": 18.8,
+      "retrieved": [
+        "Personal-Acc#p2-3",
+        "Home-Insuran#p9-10",
+        "Policy-Wordi#p10-12",
+        "Home-Insuran#p8-9",
+        "Policy-Wordi#p17-18"
+      ]
+    },
+    {
+      "id": "CD03",
+      "category": "cross_document",
+      "top_score": 0.8612,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "client_ms": 129.0,
+      "embedding_ms": 58.1,
+      "qdrant_ms": 16.1,
+      "retrieved": [
+        "Domestic-Air#p8-10",
+        "Domestic-Air#p5-8",
+        "Policy-Wordi#p4-6",
+        "Policy-Wordi#p2-4",
+        "Domestic-Air#p1-4"
+      ]
+    },
+    {
+      "id": "CD04",
+      "category": "cross_document",
+      "top_score": 0.834,
+      "context_precision": 0.8875,
+      "context_recall": 1.0,
+      "client_ms": 113.5,
+      "embedding_ms": 56.4,
+      "qdrant_ms": 21.1,
+      "retrieved": [
+        "Policy-Wordi#p4-6",
+        "Domestic-Air#p1-4",
+        "Domestic-Air#p10-11",
+        "Domestic-Air#p5-8",
+        "Policy-Wordi#p2-4"
+      ]
+    },
+    {
+      "id": "CD05",
+      "category": "cross_document",
+      "top_score": 0.8155,
+      "context_precision": 0.7000000000000001,
+      "context_recall": 0.5,
+      "client_ms": 213.3,
+      "embedding_ms": 93.4,
+      "qdrant_ms": 27.1,
+      "retrieved": [
+        "Home-Insuran#p7-8",
+        "Home-Insuran#p9-10",
+        "Domestic-Air#p1-4",
+        "Home-Insuran#p4-7",
+        "Domestic-Air#p11-14"
+      ]
+    },
+    {
+      "id": "CD06",
+      "category": "cross_document",
+      "top_score": 0.8332,
+      "context_precision": 0.2,
+      "context_recall": 0.25,
+      "client_ms": 342.2,
+      "embedding_ms": 62.1,
+      "qdrant_ms": 185.2,
+      "retrieved": [
+        "Policy-Wordi#p12-13",
+        "Policy-Wordi#p17-18",
+        "Home-Insuran#p7-8",
+        "Home-Insuran#p8-9",
+        "Policy-Wordi#p18-20"
+      ]
+    },
+    {
+      "id": "CD07",
+      "category": "cross_document",
+      "top_score": 0.8997,
+      "context_precision": 0.95,
+      "context_recall": 1.0,
+      "client_ms": 465.6,
+      "embedding_ms": 137.6,
+      "qdrant_ms": 178.7,
+      "retrieved": [
+        "Personal-Acc#p1-2",
+        "Personal-Acc#p1-2",
+        "Domestic-Air#p1-4",
+        "Domestic-Air#p5-8",
+        "Domestic-Air#p4-6"
+      ]
+    },
+    {
+      "id": "CD08",
+      "category": "cross_document",
+      "top_score": 0.8624,
+      "context_precision": 0.5833333333333333,
+      "context_recall": 0.6666666666666666,
+      "client_ms": 487.4,
+      "embedding_ms": 71.4,
+      "qdrant_ms": 221.0,
+      "retrieved": [
+        "Domestic-Air#p5-8",
+        "Domestic-Air#p11-14",
+        "Personal-Acc#p1-2",
+        "Domestic-Air#p8-10",
+        "Domestic-Air#p1-4"
+      ]
+    },
+    {
+      "id": "CD09",
+      "category": "cross_document",
+      "top_score": 0.8544,
+      "context_precision": 0.7,
+      "context_recall": 0.4,
+      "client_ms": 148.7,
+      "embedding_ms": 52.8,
+      "qdrant_ms": 29.2,
+      "retrieved": [
+        "Domestic-Air#p8-10",
+        "Policy-Wordi#p20-22",
+        "Domestic-Air#p11-14",
+        "Policy-Wordi#p21-23",
+        "Domestic-Air#p5-8"
+      ]
+    },
+    {
+      "id": "CD10",
+      "category": "cross_document",
+      "top_score": 0.8581,
+      "context_precision": 0.5,
+      "context_recall": 0.3333333333333333,
+      "client_ms": 193.6,
+      "embedding_ms": 96.1,
+      "qdrant_ms": 16.3,
+      "retrieved": [
+        "Domestic-Air#p5-8",
+        "Domestic-Air#p8-10",
+        "Domestic-Air#p1-4",
+        "Policy-Wordi#p12-13",
+        "Domestic-Air#p4-6"
+      ]
+    },
+    {
+      "id": "EX01",
+      "category": "exclusions_limitations",
+      "top_score": 0.8439,
+      "context_precision": 1.0,
+      "context_recall": 0.6,
+      "client_ms": 91.2,
+      "embedding_ms": 38.2,
+      "qdrant_ms": 20.8,
+      "retrieved": [
+        "Home-Insuran#p1-4",
+        "Home-Insuran#p8-9",
+        "Home-Insuran#p4-7",
+        "Home-Insuran#p7-8",
+        "Home-Insuran#p9-10"
+      ]
+    },
+    {
+      "id": "EX02",
+      "category": "exclusions_limitations",
+      "top_score": 0.8794,
+      "context_precision": 0.5833333333333333,
+      "context_recall": 1.0,
+      "client_ms": 122.8,
+      "embedding_ms": 42.7,
+      "qdrant_ms": 18.3,
+      "retrieved": [
+        "Motor-Insura#p2-3",
+        "Motor-Insura#p1-2",
+        "Motor-Insura#p1-1",
+        "Domestic-Air#p8-10",
+        "Motor-Insura#p2-3"
+      ]
+    },
+    {
+      "id": "EX03",
+      "category": "exclusions_limitations",
+      "top_score": 0.8921,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "client_ms": 119.4,
+      "embedding_ms": 63.7,
+      "qdrant_ms": 22.8,
+      "retrieved": [
+        "Domestic-Air#p5-8",
+        "Domestic-Air#p4-6",
+        "Domestic-Air#p1-4",
+        "Domestic-Air#p8-10",
+        "Domestic-Air#p11-14"
+      ]
+    },
+    {
+      "id": "EX04",
+      "category": "exclusions_limitations",
+      "top_score": 0.8408,
+      "context_precision": 0.7555555555555555,
+      "context_recall": 1.0,
+      "client_ms": 156.7,
+      "embedding_ms": 69.2,
+      "qdrant_ms": 43.8,
+      "retrieved": [
+        "Policy-Wordi#p17-18",
+        "Domestic-Air#p5-8",
+        "Policy-Wordi#p10-12",
+        "Policy-Wordi#p4-6",
+        "Policy-Wordi#p18-20"
+      ]
+    },
+    {
+      "id": "EX05",
+      "category": "exclusions_limitations",
+      "top_score": 0.854,
+      "context_precision": 0.6791666666666667,
+      "context_recall": 1.0,
+      "client_ms": 216.1,
+      "embedding_ms": 97.9,
+      "qdrant_ms": 42.4,
+      "retrieved": [
+        "Home-Insuran#p1-4",
+        "Home-Insuran#p12-14",
+        "Home-Insuran#p7-8",
+        "Home-Insuran#p10-11",
+        "Home-Insuran#p9-10"
+      ]
+    },
+    {
+      "id": "EX06",
+      "category": "exclusions_limitations",
+      "top_score": 0.8567,
+      "context_precision": 0.5888888888888889,
+      "context_recall": 1.0,
+      "client_ms": 148.7,
+      "embedding_ms": 56.4,
+      "qdrant_ms": 44.8,
+      "retrieved": [
+        "Domestic-Air#p4-6",
+        "Personal-Acc#p1-2",
+        "Personal-Acc#p2-3",
+        "Domestic-Air#p5-8",
+        "Personal-Acc#p1-2"
+      ]
+    },
+    {
+      "id": "UN01",
+      "category": "unanswerable",
+      "top_score": 0.8565,
+      "context_precision": null,
+      "context_recall": null,
+      "client_ms": 201.9,
+      "embedding_ms": 68.4,
+      "qdrant_ms": 50.5,
+      "retrieved": [
+        "Domestic-Air#p4-6",
+        "Domestic-Air#p5-8",
+        "Policy-Wordi#p4-6",
+        "Policy-Wordi#p2-4",
+        "Domestic-Air#p8-10"
+      ]
+    },
+    {
+      "id": "UN02",
+      "category": "unanswerable",
+      "top_score": 0.8273,
+      "context_precision": null,
+      "context_recall": null,
+      "client_ms": 122.4,
+      "embedding_ms": 53.9,
+      "qdrant_ms": 15.9,
+      "retrieved": [
+        "Home-Insuran#p1-4",
+        "Home-Insuran#p8-9",
+        "Personal-Acc#p1-2",
+        "Personal-Acc#p2-3",
+        "Home-Insuran#p9-10"
+      ]
+    },
+    {
+      "id": "UN03",
+      "category": "unanswerable",
+      "top_score": 0.8088,
+      "context_precision": null,
+      "context_recall": null,
+      "client_ms": 116.1,
+      "embedding_ms": 57.1,
+      "qdrant_ms": 16.0,
+      "retrieved": [
+        "Personal-Acc#p1-2",
+        "Personal-Acc#p2-3",
+        "Home-Insuran#p1-4",
+        "Home-Insuran#p8-9",
+        "Policy-Wordi#p18-20"
+      ]
+    },
+    {
+      "id": "UN04",
+      "category": "unanswerable",
+      "top_score": 0.7973,
+      "context_precision": null,
+      "context_recall": null,
+      "client_ms": 111.3,
+      "embedding_ms": 49.7,
+      "qdrant_ms": 17.2,
+      "retrieved": [
+        "Domestic-Air#p14-18",
+        "Personal-Acc#p1-2",
+        "Domestic-Air#p1-4",
+        "Home-Insuran#p1-4",
+        "Personal-Acc#p2-3"
+      ]
+    },
+    {
+      "id": "UN05",
+      "category": "unanswerable",
+      "top_score": 0.8331,
+      "context_precision": null,
+      "context_recall": null,
+      "client_ms": 151.5,
+      "embedding_ms": 49.2,
+      "qdrant_ms": 22.6,
+      "retrieved": [
+        "Personal-Acc#p2-3",
+        "Home-Insuran#p1-4",
+        "Personal-Acc#p1-2",
+        "Home-Insuran#p11-13",
+        "Domestic-Air#p10-11"
+      ]
+    },
+    {
+      "id": "UN06",
+      "category": "unanswerable",
+      "top_score": 0.8913,
+      "context_precision": null,
+      "context_recall": null,
+      "client_ms": 163.4,
+      "embedding_ms": 81.7,
+      "qdrant_ms": 15.2,
+      "retrieved": [
+        "Domestic-Air#p4-6",
+        "Domestic-Air#p1-4",
+        "Policy-Wordi#p2-4",
+        "Domestic-Air#p14-18",
+        "Policy-Wordi#p12-13"
+      ]
+    },
+    {
+      "id": "IR01",
+      "category": "irrelevant",
+      "top_score": 0.6949,
+      "context_precision": null,
+      "context_recall": null,
+      "client_ms": 124.0,
+      "embedding_ms": 42.6,
+      "qdrant_ms": 41.0,
+      "retrieved": [
+        "Policy-Wordi#p2-4",
+        "Policy-Wordi#p20-22",
+        "Home-Insuran#p1-4",
+        "Home-Insuran#p10-11",
+        "Home-Insuran#p11-13"
+      ]
+    },
+    {
+      "id": "IR02",
+      "category": "irrelevant",
+      "top_score": 0.7067,
+      "context_precision": null,
+      "context_recall": null,
+      "client_ms": 188.1,
+      "embedding_ms": 71.3,
+      "qdrant_ms": 24.4,
+      "retrieved": [
+        "Home-Insuran#p7-8",
+        "Home-Insuran#p11-13",
+        "Personal-Acc#p1-2",
+        "Home-Insuran#p8-9",
+        "Policy-Wordi#p7-10"
+      ]
+    },
+    {
+      "id": "IR03",
+      "category": "irrelevant",
+      "top_score": 0.7263,
+      "context_precision": null,
+      "context_recall": null,
+      "client_ms": 164.3,
+      "embedding_ms": 73.9,
+      "qdrant_ms": 20.5,
+      "retrieved": [
+        "Policy-Wordi#p13-17",
+        "Policy-Wordi#p12-13",
+        "Policy-Wordi#p21-23",
+        "Policy-Wordi#p7-10",
+        "Domestic-Air#p11-14"
+      ]
+    },
+    {
+      "id": "IR04",
+      "category": "irrelevant",
+      "top_score": 0.6724,
+      "context_precision": null,
+      "context_recall": null,
+      "client_ms": 140.8,
+      "embedding_ms": 53.9,
+      "qdrant_ms": 18.1,
+      "retrieved": [
+        "Domestic-Air#p14-18",
+        "Policy-Wordi#p20-22",
+        "Domestic-Air#p17-18",
+        "Policy-Wordi#p17-18",
+        "Policy-Wordi#p18-20"
+      ]
+    },
+    {
+      "id": "IR05",
+      "category": "irrelevant",
+      "top_score": 0.7784,
+      "context_precision": null,
+      "context_recall": null,
+      "client_ms": 111.3,
+      "embedding_ms": 42.1,
+      "qdrant_ms": 16.8,
+      "retrieved": [
+        "Domestic-Air#p14-18",
+        "Home-Insuran#p10-11",
+        "Personal-Acc#p2-3",
+        "Policy-Wordi#p20-22",
+        "Home-Insuran#p11-13"
+      ]
+    },
+    {
+      "id": "IR06",
+      "category": "irrelevant",
+      "top_score": 0.6978,
+      "context_precision": null,
+      "context_recall": null,
+      "client_ms": 147.4,
+      "embedding_ms": 71.3,
+      "qdrant_ms": 39.6,
+      "retrieved": [
+        "Domestic-Air#p14-18",
+        "Domestic-Air#p11-14",
+        "Home-Insuran#p1-4",
+        "Home-Insuran#p10-11",
+        "Domestic-Air#p1-4"
+      ]
+    }
+  ]
+}

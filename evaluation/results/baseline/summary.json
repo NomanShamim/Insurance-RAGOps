@@ -1,0 +1,90 @@
+{
+  "label": "baseline",
+  "collection": "insurance_policies (default)",
+  "top_k": 5,
+  "judge_model": "gemini-3.5-flash-lite",
+  "judge_calls": 34,
+  "judge_tokens": {
+    "input": 96474,
+    "output": 21808
+  },
+  "finished_at": "2026-12-10T17:53:55",
+  "generation": {
+    "model": "gemini-2.5-flash",
+    "mode": "gemini",
+    "thinking_budget": 0,
+    "source": "added after the run from generation-service logs 17:42-17:54 UTC (all calls model=gemini-2.5-flash, mode=gemini); evaluate.py now records this automatically"
+  },
+  "judge_model_version": "3.5-flash-lite-07-2026 (models.get, 2026-12-10)",
+  "generation_model_version": "001 (models.get, 2026-12-10)",
+  "questions_in_set": 55,
+  "completed": 55,
+  "failed": 0,
+  "pending": 0,
+  "questions": 55,
+  "request_errors": 0,
+  "judge_errors": 0,
+  "overall": {
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.7091,
+    "context_precision": 0.6666,
+    "context_recall": 0.7459,
+    "answer_correctness": 0.6636,
+    "false_abstention_rate": 0.2093
+  },
+  "by_category": {
+    "complex_conditional": {
+      "n": 11,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.6474,
+      "context_precision": 0.5894,
+      "context_recall": 0.75,
+      "answer_correctness": 0.6115
+    },
+    "cross_document": {
+      "n": 10,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.5395,
+      "context_precision": 0.6922,
+      "context_recall": 0.4638,
+      "answer_correctness": 0.4518
+    },
+    "exclusions_limitations": {
+      "n": 6,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8785,
+      "context_precision": 0.8583,
+      "context_recall": 0.8222,
+      "answer_correctness": 0.9386
+    },
+    "irrelevant": {
+      "n": 6,
+      "abstention_accuracy": 1.0
+    },
+    "simple_factual": {
+      "n": 16,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.7939,
+      "context_precision": 0.6317,
+      "context_recall": 0.8906,
+      "answer_correctness": 0.7288
+    },
+    "unanswerable": {
+      "n": 6,
+      "abstention_accuracy": 1.0
+    }
+  },
+  "latency_s": {
+    "avg": 3.4428,
+    "p50": 2.42,
+    "p95": 9.494,
+    "server_avg": 3.3987,
+    "server_p95": 9.48,
+    "avg_answered_with_llm": 3.7331
+  },
+  "tokens": {
+    "avg_input": 2704.28,
+    "avg_output": 136.2,
+    "total_cost_usd": 0.057589
+  }
+}

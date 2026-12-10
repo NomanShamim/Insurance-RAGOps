@@ -1,0 +1,50 @@
+# Alert rules (view at http://localhost:9090/alerts or in Grafana > Alerting).
+# `for` durations are short so alerts can be demonstrated live.
+groups:
+  - name: rag-alerts
+    rules:
+      - alert: HighQueryLatency
+        expr: |
+          histogram_quantile(0.95, sum by (le) (rate(rag_query_latency_seconds_bucket[1m]))) > 8
+        for: 1m
+        labels: { severity: warning }
+        annotations:
+          summary: "P95 end-to-end /ask latency above 8 s"
+          description: "P95 latency is {{ $value | humanizeDuration }} over the last minute."
+
+      - alert: HighErrorRate
+        expr: |
+          (
+            sum(rate(http_requests_total{service="api", path="/ask", status=~"5.."}[1m]))
+            /
+            clamp_min(sum(rate(http_requests_total{service="api", path="/ask"}[1m])), 1e-9)
+          ) > 0.05
+        for: 1m
+        labels: { severity: critical }
+        annotations:
+          summary: "More than 5% of /ask requests are failing"
+          description: "Error rate is {{ $value | humanizePercentage }}."
+
+      # A scrape target that fails (up == 0), OR an online service with no healthy replica at all.
+      # The second part is needed because DNS service discovery drops stopped replicas entirely.
+      # The offline pipeline (ingestion, doc-embedding) may be stopped on purpose, so it is not listed.
+      - alert: ServiceUnavailable
+        expr: |
+          up == 0
+          or label_replace(absent(up{job="api"} == 1), "job", "api", "", "")
+          or label_replace(absent(up{job="retrieval"} == 1), "job", "retrieval", "", "")
+          or label_replace(absent(up{job="embedding"} == 1), "job", "embedding", "", "")
+          or label_replace(absent(up{job="generation"} == 1), "job", "generation", "", "")
+        for: 30s
+        labels: { severity: critical }
+        annotations:
+          summary: "{{ $labels.job }} is unavailable"
+          description: "Target {{ $labels.instance }} of {{ $labels.job }} is down or the service has no healthy replica."
+
+      - alert: LLMApiFailures
+        expr: sum(increase(llm_requests_total{outcome=~"unavailable|config_error"}[5m])) > 3
+        for: 0m
+        labels: { severity: warning }
+        annotations:
+          summary: "Gemini API calls are failing"
+          description: "{{ $value }} failed LLM calls in the last 5 minutes."

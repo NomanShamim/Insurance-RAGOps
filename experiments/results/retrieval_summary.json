@@ -1,0 +1,662 @@
+[
+  {
+    "config": "A_c256_o10_k5",
+    "chunk_size": 256,
+    "overlap": 0.1,
+    "top_k": 5,
+    "sweeps": [
+      "chunk_size"
+    ],
+    "index_collection": "exp_c256_o10",
+    "index_points": 150,
+    "index_ingest_wall_s": 49.4,
+    "index_started_utc": "2026-12-10T18:11:01Z",
+    "index_finished_utc": "2026-12-10T18:11:51Z",
+    "index_ingest_summary": {
+      "indexed": 5,
+      "duplicate": 0,
+      "invalid": 0,
+      "failed": 0
+    },
+    "index_indexed_doc_seconds": 84.6,
+    "context_precision": 0.73,
+    "context_recall": 0.785,
+    "n_answerable": 43,
+    "retrieval_latency_ms": {
+      "client": {
+        "avg": 112.1,
+        "p50": 103.2,
+        "p95": 212.8,
+        "max": 249.8
+      },
+      "query_embedding": {
+        "avg": 50.6,
+        "p50": 45.1,
+        "p95": 122.4,
+        "max": 145.1
+      },
+      "qdrant": {
+        "avg": 17.5,
+        "p50": 15.8,
+        "p95": 29.7,
+        "max": 37.7
+      }
+    },
+    "by_category": {
+      "complex_conditional": {
+        "n": 11,
+        "top_score_min": 0.849,
+        "top_score_mean": 0.884,
+        "top_score_max": 0.929,
+        "context_precision": 0.803,
+        "context_recall": 0.932
+      },
+      "cross_document": {
+        "n": 10,
+        "top_score_min": 0.84,
+        "top_score_mean": 0.863,
+        "top_score_max": 0.896,
+        "context_precision": 0.637,
+        "context_recall": 0.375
+      },
+      "exclusions_limitations": {
+        "n": 6,
+        "top_score_min": 0.865,
+        "top_score_mean": 0.897,
+        "top_score_max": 0.933,
+        "context_precision": 0.698,
+        "context_recall": 0.878
+      },
+      "irrelevant": {
+        "n": 6,
+        "top_score_min": 0.662,
+        "top_score_mean": 0.71,
+        "top_score_max": 0.768,
+        "context_precision": null,
+        "context_recall": null
+      },
+      "simple_factual": {
+        "n": 16,
+        "top_score_min": 0.844,
+        "top_score_mean": 0.88,
+        "top_score_max": 0.904,
+        "context_precision": 0.75,
+        "context_recall": 0.906
+      },
+      "unanswerable": {
+        "n": 6,
+        "top_score_min": 0.806,
+        "top_score_mean": 0.847,
+        "top_score_max": 0.888,
+        "context_precision": null,
+        "context_recall": null
+      }
+    }
+  },
+  {
+    "config": "B_c512_o10_k5",
+    "chunk_size": 512,
+    "overlap": 0.1,
+    "top_k": 5,
+    "sweeps": [
+      "chunk_size",
+      "overlap",
+      "top_k"
+    ],
+    "index_collection": "insurance_policies",
+    "index_points": 73,
+    "index_ingest_wall_s": 0.4,
+    "index_started_utc": "2026-12-10T18:12:02Z",
+    "index_finished_utc": "2026-12-10T18:12:02Z",
+    "index_ingest_summary": {
+      "indexed": 0,
+      "duplicate": 5,
+      "invalid": 0,
+      "failed": 0
+    },
+    "index_indexed_doc_seconds": 0,
+    "context_precision": 0.667,
+    "context_recall": 0.746,
+    "n_answerable": 43,
+    "retrieval_latency_ms": {
+      "client": {
+        "avg": 92.6,
+        "p50": 87.9,
+        "p95": 177.2,
+        "max": 230.4
+      },
+      "query_embedding": {
+        "avg": 42.5,
+        "p50": 35.4,
+        "p95": 71.0,
+        "max": 162.6
+      },
+      "qdrant": {
+        "avg": 14.8,
+        "p50": 12.8,
+        "p95": 23.9,
+        "max": 35.3
+      }
+    },
+    "by_category": {
+      "complex_conditional": {
+        "n": 11,
+        "top_score_min": 0.857,
+        "top_score_mean": 0.881,
+        "top_score_max": 0.916,
+        "context_precision": 0.589,
+        "context_recall": 0.75
+      },
+      "cross_document": {
+        "n": 10,
+        "top_score_min": 0.82,
+        "top_score_mean": 0.856,
+        "top_score_max": 0.892,
+        "context_precision": 0.692,
+        "context_recall": 0.464
+      },
+      "exclusions_limitations": {
+        "n": 6,
+        "top_score_min": 0.86,
+        "top_score_mean": 0.882,
+        "top_score_max": 0.913,
+        "context_precision": 0.858,
+        "context_recall": 0.822
+      },
+      "irrelevant": {
+        "n": 6,
+        "top_score_min": 0.681,
+        "top_score_mean": 0.711,
+        "top_score_max": 0.765,
+        "context_precision": null,
+        "context_recall": null
+      },
+      "simple_factual": {
+        "n": 16,
+        "top_score_min": 0.827,
+        "top_score_mean": 0.869,
+        "top_score_max": 0.901,
+        "context_precision": 0.632,
+        "context_recall": 0.891
+      },
+      "unanswerable": {
+        "n": 6,
+        "top_score_min": 0.798,
+        "top_score_mean": 0.844,
+        "top_score_max": 0.895,
+        "context_precision": null,
+        "context_recall": null
+      }
+    }
+  },
+  {
+    "config": "C_c1024_o10_k5",
+    "chunk_size": 1024,
+    "overlap": 0.1,
+    "top_k": 5,
+    "sweeps": [
+      "chunk_size"
+    ],
+    "index_collection": "exp_c1024_o10",
+    "index_points": 37,
+    "index_ingest_wall_s": 90.8,
+    "index_started_utc": "2026-12-10T18:12:11Z",
+    "index_finished_utc": "2026-12-10T18:13:42Z",
+    "index_ingest_summary": {
+      "indexed": 5,
+      "duplicate": 0,
+      "invalid": 0,
+      "failed": 0
+    },
+    "index_indexed_doc_seconds": 153.8,
+    "context_precision": 0.714,
+    "context_recall": 0.832,
+    "n_answerable": 43,
+    "retrieval_latency_ms": {
+      "client": {
+        "avg": 294.4,
+        "p50": 173.0,
+        "p95": 1571.1,
+        "max": 2291.6
+      },
+      "query_embedding": {
+        "avg": 91.6,
+        "p50": 64.4,
+        "p95": 145.5,
+        "max": 943.4
+      },
+      "qdrant": {
+        "avg": 94.0,
+        "p50": 29.2,
+        "p95": 221.0,
+        "max": 2078.4
+      }
+    },
+    "by_category": {
+      "complex_conditional": {
+        "n": 11,
+        "top_score_min": 0.841,
+        "top_score_mean": 0.869,
+        "top_score_max": 0.909,
+        "context_precision": 0.673,
+        "context_recall": 0.841
+      },
+      "cross_document": {
+        "n": 10,
+        "top_score_min": 0.816,
+        "top_score_mean": 0.852,
+        "top_score_max": 0.9,
+        "context_precision": 0.752,
+        "context_recall": 0.62
+      },
+      "exclusions_limitations": {
+        "n": 6,
+        "top_score_min": 0.841,
+        "top_score_mean": 0.861,
+        "top_score_max": 0.892,
+        "context_precision": 0.768,
+        "context_recall": 0.933
+      },
+      "irrelevant": {
+        "n": 6,
+        "top_score_min": 0.672,
+        "top_score_mean": 0.713,
+        "top_score_max": 0.778,
+        "context_precision": null,
+        "context_recall": null
+      },
+      "simple_factual": {
+        "n": 16,
+        "top_score_min": 0.823,
+        "top_score_mean": 0.857,
+        "top_score_max": 0.883,
+        "context_precision": 0.697,
+        "context_recall": 0.922
+      },
+      "unanswerable": {
+        "n": 6,
+        "top_score_min": 0.797,
+        "top_score_mean": 0.836,
+        "top_score_max": 0.891,
+        "context_precision": null,
+        "context_recall": null
+      }
+    }
+  },
+  {
+    "config": "D_c512_o0_k5",
+    "chunk_size": 512,
+    "overlap": 0.0,
+    "top_k": 5,
+    "sweeps": [
+      "overlap"
+    ],
+    "index_collection": "exp_c512_o0",
+    "index_points": 71,
+    "index_ingest_wall_s": 52.1,
+    "index_started_utc": "2026-12-10T18:14:06Z",
+    "index_finished_utc": "2026-12-10T18:14:58Z",
+    "index_ingest_summary": {
+      "indexed": 5,
+      "duplicate": 0,
+      "invalid": 0,
+      "failed": 0
+    },
+    "index_indexed_doc_seconds": 88.9,
+    "context_precision": 0.681,
+    "context_recall": 0.769,
+    "n_answerable": 43,
+    "retrieval_latency_ms": {
+      "client": {
+        "avg": 120.2,
+        "p50": 108.9,
+        "p95": 183.8,
+        "max": 388.8
+      },
+      "query_embedding": {
+        "avg": 53.2,
+        "p50": 43.9,
+        "p95": 98.0,
+        "max": 292.2
+      },
+      "qdrant": {
+        "avg": 19.4,
+        "p50": 16.1,
+        "p95": 41.3,
+        "max": 83.0
+      }
+    },
+    "by_category": {
+      "complex_conditional": {
+        "n": 11,
+        "top_score_min": 0.852,
+        "top_score_mean": 0.878,
+        "top_score_max": 0.916,
+        "context_precision": 0.63,
+        "context_recall": 0.864
+      },
+      "cross_document": {
+        "n": 10,
+        "top_score_min": 0.82,
+        "top_score_mean": 0.858,
+        "top_score_max": 0.899,
+        "context_precision": 0.703,
+        "context_recall": 0.507
+      },
+      "exclusions_limitations": {
+        "n": 6,
+        "top_score_min": 0.86,
+        "top_score_mean": 0.883,
+        "top_score_max": 0.922,
+        "context_precision": 0.908,
+        "context_recall": 0.789
+      },
+      "irrelevant": {
+        "n": 6,
+        "top_score_min": 0.66,
+        "top_score_mean": 0.708,
+        "top_score_max": 0.768,
+        "context_precision": null,
+        "context_recall": null
+      },
+      "simple_factual": {
+        "n": 16,
+        "top_score_min": 0.831,
+        "top_score_mean": 0.869,
+        "top_score_max": 0.897,
+        "context_precision": 0.616,
+        "context_recall": 0.859
+      },
+      "unanswerable": {
+        "n": 6,
+        "top_score_min": 0.798,
+        "top_score_mean": 0.845,
+        "top_score_max": 0.898,
+        "context_precision": null,
+        "context_recall": null
+      }
+    }
+  },
+  {
+    "config": "E_c512_o20_k5",
+    "chunk_size": 512,
+    "overlap": 0.2,
+    "top_k": 5,
+    "sweeps": [
+      "overlap"
+    ],
+    "index_collection": "exp_c512_o20",
+    "index_points": 81,
+    "index_ingest_wall_s": 67.3,
+    "index_started_utc": "2026-12-10T18:15:09Z",
+    "index_finished_utc": "2026-12-10T18:16:16Z",
+    "index_ingest_summary": {
+      "indexed": 5,
+      "duplicate": 0,
+      "invalid": 0,
+      "failed": 0
+    },
+    "index_indexed_doc_seconds": 120.0,
+    "context_precision": 0.791,
+    "context_recall": 0.852,
+    "n_answerable": 43,
+    "retrieval_latency_ms": {
+      "client": {
+        "avg": 94.0,
+        "p50": 81.4,
+        "p95": 149.6,
+        "max": 201.3
+      },
+      "query_embedding": {
+        "avg": 40.6,
+        "p50": 35.3,
+        "p95": 67.4,
+        "max": 86.7
+      },
+      "qdrant": {
+        "avg": 15.0,
+        "p50": 13.9,
+        "p95": 23.2,
+        "max": 28.9
+      }
+    },
+    "by_category": {
+      "complex_conditional": {
+        "n": 11,
+        "top_score_min": 0.856,
+        "top_score_mean": 0.882,
+        "top_score_max": 0.916,
+        "context_precision": 0.738,
+        "context_recall": 0.841
+      },
+      "cross_document": {
+        "n": 10,
+        "top_score_min": 0.828,
+        "top_score_mean": 0.86,
+        "top_score_max": 0.906,
+        "context_precision": 0.823,
+        "context_recall": 0.654
+      },
+      "exclusions_limitations": {
+        "n": 6,
+        "top_score_min": 0.863,
+        "top_score_mean": 0.884,
+        "top_score_max": 0.909,
+        "context_precision": 0.921,
+        "context_recall": 0.933
+      },
+      "irrelevant": {
+        "n": 6,
+        "top_score_min": 0.681,
+        "top_score_mean": 0.711,
+        "top_score_max": 0.763,
+        "context_precision": null,
+        "context_recall": null
+      },
+      "simple_factual": {
+        "n": 16,
+        "top_score_min": 0.827,
+        "top_score_mean": 0.869,
+        "top_score_max": 0.898,
+        "context_precision": 0.758,
+        "context_recall": 0.953
+      },
+      "unanswerable": {
+        "n": 6,
+        "top_score_min": 0.798,
+        "top_score_mean": 0.843,
+        "top_score_max": 0.895,
+        "context_precision": null,
+        "context_recall": null
+      }
+    }
+  },
+  {
+    "config": "F_c512_o10_k3",
+    "chunk_size": 512,
+    "overlap": 0.1,
+    "top_k": 3,
+    "sweeps": [
+      "top_k"
+    ],
+    "index_collection": "insurance_policies",
+    "index_points": 73,
+    "index_ingest_wall_s": 0.4,
+    "index_started_utc": "2026-12-10T18:12:02Z",
+    "index_finished_utc": "2026-12-10T18:12:02Z",
+    "index_ingest_summary": {
+      "indexed": 0,
+      "duplicate": 5,
+      "invalid": 0,
+      "failed": 0
+    },
+    "index_indexed_doc_seconds": 0,
+    "context_precision": 0.678,
+    "context_recall": 0.64,
+    "n_answerable": 43,
+    "retrieval_latency_ms": {
+      "client": {
+        "avg": 87.6,
+        "p50": 78.6,
+        "p95": 138.7,
+        "max": 227.7
+      },
+      "query_embedding": {
+        "avg": 41.0,
+        "p50": 36.8,
+        "p95": 65.9,
+        "max": 170.5
+      },
+      "qdrant": {
+        "avg": 13.6,
+        "p50": 12.7,
+        "p95": 21.1,
+        "max": 23.2
+      }
+    },
+    "by_category": {
+      "complex_conditional": {
+        "n": 11,
+        "top_score_min": 0.857,
+        "top_score_mean": 0.881,
+        "top_score_max": 0.916,
+        "context_precision": 0.561,
+        "context_recall": 0.614
+      },
+      "cross_document": {
+        "n": 10,
+        "top_score_min": 0.82,
+        "top_score_mean": 0.856,
+        "top_score_max": 0.892,
+        "context_precision": 0.75,
+        "context_recall": 0.404
+      },
+      "exclusions_limitations": {
+        "n": 6,
+        "top_score_min": 0.86,
+        "top_score_mean": 0.882,
+        "top_score_max": 0.913,
+        "context_precision": 0.889,
+        "context_recall": 0.789
+      },
+      "irrelevant": {
+        "n": 6,
+        "top_score_min": 0.681,
+        "top_score_mean": 0.711,
+        "top_score_max": 0.765,
+        "context_precision": null,
+        "context_recall": null
+      },
+      "simple_factual": {
+        "n": 16,
+        "top_score_min": 0.827,
+        "top_score_mean": 0.869,
+        "top_score_max": 0.901,
+        "context_precision": 0.635,
+        "context_recall": 0.75
+      },
+      "unanswerable": {
+        "n": 6,
+        "top_score_min": 0.798,
+        "top_score_mean": 0.844,
+        "top_score_max": 0.895,
+        "context_precision": null,
+        "context_recall": null
+      }
+    }
+  },
+  {
+    "config": "G_c512_o10_k10",
+    "chunk_size": 512,
+    "overlap": 0.1,
+    "top_k": 10,
+    "sweeps": [
+      "top_k"
+    ],
+    "index_collection": "insurance_policies",
+    "index_points": 73,
+    "index_ingest_wall_s": 0.4,
+    "index_started_utc": "2026-12-10T18:12:02Z",
+    "index_finished_utc": "2026-12-10T18:12:02Z",
+    "index_ingest_summary": {
+      "indexed": 0,
+      "duplicate": 5,
+      "invalid": 0,
+      "failed": 0
+    },
+    "index_indexed_doc_seconds": 0,
+    "context_precision": 0.646,
+    "context_recall": 0.912,
+    "n_answerable": 43,
+    "retrieval_latency_ms": {
+      "client": {
+        "avg": 113.7,
+        "p50": 92.6,
+        "p95": 208.4,
+        "max": 229.4
+      },
+      "query_embedding": {
+        "avg": 48.9,
+        "p50": 42.1,
+        "p95": 102.5,
+        "max": 107.2
+      },
+      "qdrant": {
+        "avg": 19.0,
+        "p50": 15.7,
+        "p95": 42.1,
+        "max": 51.7
+      }
+    },
+    "by_category": {
+      "complex_conditional": {
+        "n": 11,
+        "top_score_min": 0.857,
+        "top_score_mean": 0.881,
+        "top_score_max": 0.916,
+        "context_precision": 0.566,
+        "context_recall": 0.977
+      },
+      "cross_document": {
+        "n": 10,
+        "top_score_min": 0.82,
+        "top_score_mean": 0.856,
+        "top_score_max": 0.892,
+        "context_precision": 0.669,
+        "context_recall": 0.693
+      },
+      "exclusions_limitations": {
+        "n": 6,
+        "top_score_min": 0.86,
+        "top_score_mean": 0.882,
+        "top_score_max": 0.913,
+        "context_precision": 0.765,
+        "context_recall": 0.967
+      },
+      "irrelevant": {
+        "n": 6,
+        "top_score_min": 0.681,
+        "top_score_mean": 0.711,
+        "top_score_max": 0.765,
+        "context_precision": null,
+        "context_recall": null
+      },
+      "simple_factual": {
+        "n": 16,
+        "top_score_min": 0.827,
+        "top_score_mean": 0.869,
+        "top_score_max": 0.901,
+        "context_precision": 0.642,
+        "context_recall": 0.984
+      },
+      "unanswerable": {
+        "n": 6,
+        "top_score_min": 0.798,
+        "top_score_mean": 0.844,
+        "top_score_max": 0.895,
+        "context_precision": null,
+        "context_recall": null
+      }
+    }
+  }
+]

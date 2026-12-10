@@ -1,0 +1,17 @@
+{
+  "requests": 420,
+  "non_200": 0,
+  "non_gate_abstentions": 0,
+  "idle_ms": {
+    "n": 76,
+    "avg": 122.7,
+    "p95": 289.4,
+    "max": 1188.4
+  },
+  "during_indexing_ms": {
+    "n": 255,
+    "avg": 190.0,
+    "p95": 373.5,
+    "max": 6061.2
+  }
+}

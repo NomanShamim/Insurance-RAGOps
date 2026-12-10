@@ -1,0 +1,58 @@
+{
+  "dataset": "UBL Insurers - Policy Wordings",
+  "source_page": "https://ublinsurers.com/media/policy-wordings",
+  "downloaded_on": "2026-12-10",
+  "snapshot_note": "All 5 PDFs listed on the source page on the download date. NOT confirmed as the instructor-approved snapshot - confirm with the instructor and compare SHA-256 checksums.",
+  "documents": [
+    {
+      "file_name": "Domestic-Air-Travel-Policy-Wording.pdf",
+      "title": "Domestic Air Travel Insurance Policy Wording",
+      "product_line": "travel (domestic)",
+      "url": "https://ublinsurers.com/media/policy-wordings/Domestic-Air-Travel-Policy-Wording.pdf",
+      "sha256": "ae80d89e9b74db65e7a071025f62f9300f9fcad3274ed324b424840af0f52413",
+      "bytes": 5802541,
+      "pages": 19,
+      "text_layer": true
+    },
+    {
+      "file_name": "Home-Insurance-Policy-Wording.pdf",
+      "title": "Home Insurance Policy Wording",
+      "product_line": "home",
+      "url": "https://ublinsurers.com/media/policy-wordings/Home-Insurance-Policy-Wording.pdf",
+      "sha256": "8d2a051fcdd9761e7e63652d6b16740b026e6217d477a2b9cc94dfac2b6375f3",
+      "bytes": 2401417,
+      "pages": 14,
+      "text_layer": false
+    },
+    {
+      "file_name": "Motor-Insurance-Policy-Wording.pdf",
+      "title": "Motor Insurance (Private Car) Policy Wording",
+      "product_line": "motor",
+      "url": "https://ublinsurers.com/media/policy-wordings/Motor-Insurance-Policy-Wording.pdf",
+      "sha256": "3b9719692ad6295ce6b69f67fcb2b63057975bb354e5508c28015323e751f660",
+      "bytes": 1072513,
+      "pages": 3,
+      "text_layer": false
+    },
+    {
+      "file_name": "Personal-Accident-Insurance-Policy-Wording.pdf",
+      "title": "Personal Accident Insurance Policy Wording",
+      "product_line": "personal accident",
+      "url": "https://ublinsurers.com/media/policy-wordings/Personal-Accident-Insurance-Policy-Wording.pdf",
+      "sha256": "3f9e8ee930dad928b48894b258f801da8a1fd67f9fdee281f2749f1b0d77d54d",
+      "bytes": 546289,
+      "pages": 3,
+      "text_layer": false
+    },
+    {
+      "file_name": "Policy-Wording-ScheduleEx.-Countries.pdf",
+      "title": "International Travel Insurance Policy Wording (Schedule Ex. Countries)",
+      "product_line": "travel (international)",
+      "url": "https://ublinsurers.com/media/policy-wordings/Policy-Wording-ScheduleEx.-Countries.pdf",
+      "sha256": "cdc020b0c31acdd9fee680f6cd986eac1fb958dc4a6dcedf0549f0f70a7a0880",
+      "bytes": 860993,
+      "pages": 23,
+      "text_layer": true
+    }
+  ]
+}

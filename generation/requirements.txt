@@ -1,0 +1,2 @@
+-r ../common/requirements.txt
+google-genai==3.9.0
